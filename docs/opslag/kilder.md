@@ -1,0 +1,26 @@
+# Kilder og videre læsning
+
+## RAG
+
+- Anthropic: [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents). Om opslag og værktøjer som byggeklodser i AI-løsninger
+- Claude: [Hvad er projekter?](https://support.claude.com/en/articles/9517075-what-are-projects) Om projektviden, og om RAG i projekter på de betalte planer
+- Claude: [Opret og administrér projekter](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects). Projekter findes også på den gratis plan, op til fem
+
+## MCP
+
+- [modelcontextprotocol.io](https://modelcontextprotocol.io). Standardens officielle side
+- Anthropic: [Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), december 2025
+- OpenCode: [MCP-servere](https://opencode.ai/docs/mcp-servers/). Opsætning i `opencode.json`, `/mcps` og rettigheder for MCP-værktøjer
+- OpenCode: [Rettigheder](https://opencode.ai/docs/permissions/)
+- Microsoft: [Microsoft Learn MCP Server](https://learn.microsoft.com/training/support/mcp). Serveren i øvelserne
+- Claude: [Brug connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
+
+## Sikkerhed
+
+- OWASP: [Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/). Om prompt injection og om agenter med for mange rettigheder
+
+## De andre kurser
+
+- [Lær OpenCode](https://hellstern.github.io/laer-opencode/). Agenter, rettigheder og agentfiler
+- [Lær skills](https://hellstern.github.io/laer-skills/). Byg dine egne skills
+- [Ordliste](https://hellstern.github.io/laer-ordliste/). Alle begreber fra AI-forløbet

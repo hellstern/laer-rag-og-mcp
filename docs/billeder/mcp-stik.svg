@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker></defs>
+<rect x="2" y="2" width="896" height="356" rx="14" fill="#F4F7FC"/>
+<text x="140" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">MCP-KLIENTER</text>
+<text x="760" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">MCP-SERVERE</text>
+<rect x="40" y="60" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><text x="140" y="102" text-anchor="middle" font-size="18" font-weight="700" fill="#0C2460">Claude</text>
+<line x1="248" y1="95" x2="372" y2="180" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="40" y="155" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><text x="140" y="197" text-anchor="middle" font-size="18" font-weight="700" fill="#0C2460">OpenCode</text>
+<line x1="248" y1="190" x2="372" y2="180" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="40" y="250" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><text x="140" y="292" text-anchor="middle" font-size="18" font-weight="700" fill="#0C2460">Copilot</text>
+<line x1="248" y1="285" x2="372" y2="180" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="380" y="120" width="140" height="120" rx="14" fill="#0C2460"/><text x="450" y="176" text-anchor="middle" font-size="26" font-weight="700" fill="#fff">MCP</text><text x="450" y="200" text-anchor="middle" font-size="12" fill="#c8d4ee">fælles stik</text>
+<line x1="528" y1="180" x2="652" y2="95" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="660" y="60" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><rect x="660" y="60" width="6" height="70" rx="3" fill="#2484FC"/><text x="680" y="90" font-size="17" font-weight="700" fill="#0C2460">Dokumentation</text><text x="680" y="112" font-size="13" fill="#5a6378">Værktøjer: søg, hent side</text>
+<line x1="528" y1="180" x2="652" y2="190" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="660" y="155" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><rect x="660" y="155" width="6" height="70" rx="3" fill="#2484FC"/><text x="680" y="185" font-size="17" font-weight="700" fill="#0C2460">Kalender</text><text x="680" y="207" font-size="13" fill="#5a6378">Værktøjer: find tid, book</text>
+<line x1="528" y1="180" x2="652" y2="285" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<rect x="660" y="250" width="200" height="70" rx="10" fill="#fff" stroke="#d5dff0"/><rect x="660" y="250" width="6" height="70" rx="3" fill="#2484FC"/><text x="680" y="280" font-size="17" font-weight="700" fill="#0C2460">Ordresystem</text><text x="680" y="302" font-size="13" fill="#5a6378">Værktøjer: slå ordre op</text>
+<text x="450" y="336" text-anchor="middle" font-size="13" font-style="italic" fill="#5a6378">AI'en beder om et værktøj. Programmet udfører det og giver svaret tilbage</text>
+</svg>

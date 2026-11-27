@@ -1,0 +1,78 @@
+site_name: Lær RAG og MCP
+site_url: https://hellstern.github.io/laer-rag-og-mcp/
+repo_url: https://github.com/hellstern/laer-rag-og-mcp
+edit_uri: ""
+site_description: Et praktisk kursus i, hvordan AI får adgang til jeres dokumenter og systemer, skrevet til dig, der ikke er udvikler
+site_author: Azanta
+copyright: Azanta.ai, kursusmateriale til deltagere på Azantas AI-forløb
+
+theme:
+  name: material
+  language: da
+  palette:
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Skift til mørk visning
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Skift til lys visning
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  icon:
+    logo: material/database-search-outline
+
+extra_css:
+  - stylesheets/azanta.css
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys
+  - pymdownx.tabbed:
+      alternate_style: true
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Forside:
+      - index.md
+  - 1. Kom i gang:
+      - start/index.md
+      - "Casen: Lyngholt Tæpper": start/casen.md
+      - Dine data: start/data.md
+  - 2. RAG:
+      - rag/index.md
+      - Prøv RAG i et Claude-projekt: rag/claude-projekt.md
+      - Prøv RAG i OpenCode: rag/opencode.md
+      - Test svarene med evals: rag/evals.md
+      - Når dokumenterne er problemet: rag/dokumenter.md
+  - 3. MCP:
+      - mcp/index.md
+      - Kobl en MCP-server på OpenCode: mcp/opencode.md
+      - Hvad må agenten?: mcp/rettigheder.md
+      - MCP i Claude: mcp/claude.md
+      - MCP hos kunden: mcp/hos-kunden.md
+  - 4. Opslag:
+      - opslag/index.md
+      - Ordliste: opslag/ordliste.md
+      - Fejlfinding: opslag/fejlfinding.md
+      - Kilder og videre læsning: opslag/kilder.md

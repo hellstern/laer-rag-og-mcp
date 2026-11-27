@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker></defs>
+<rect x="2" y="2" width="896" height="296" rx="14" fill="#F4F7FC"/>
+<rect x="30" y="50" width="240" height="190" rx="10" fill="#fff" stroke="#d5dff0"/>
+<circle cx="64" cy="84" r="17" fill="#2484FC"/><text x="64" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<text x="92" y="90" font-size="18" font-weight="700" fill="#0C2460">Spørgsmålet</text>
+<text x="50" y="128" font-size="14" fill="#1E2433">"Hvad får jeg for</text>
+<text x="50" y="149" font-size="14" fill="#1E2433">kørsel i egen bil?"</text>
+<rect x="330" y="50" width="240" height="190" rx="10" fill="#fff" stroke="#d5dff0"/>
+<circle cx="364" cy="84" r="17" fill="#2484FC"/><text x="364" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">2</text>
+<text x="392" y="90" font-size="18" font-weight="700" fill="#0C2460">Opslaget</text>
+<text x="350" y="128" font-size="14" fill="#1E2433">Løsningen finder de</text>
+<text x="350" y="149" font-size="14" fill="#1E2433">relevante stykker:</text>
+<text x="350" y="170" font-size="14" fill="#1E2433">håndbog 2026, afsnit 5</text>
+<rect x="630" y="50" width="240" height="190" rx="10" fill="#fff" stroke="#d5dff0"/>
+<circle cx="664" cy="84" r="17" fill="#2484FC"/><text x="664" y="89" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<text x="692" y="90" font-size="18" font-weight="700" fill="#0C2460">Svaret</text>
+<text x="650" y="128" font-size="14" fill="#1E2433">Modellen svarer ud fra</text>
+<text x="650" y="149" font-size="14" fill="#1E2433">stykkerne: 2,90 kr. pr. km.</text>
+<text x="650" y="170" font-size="14" fill="#1E2433">Kilde: håndbog 2026, afsnit 5</text>
+<line x1="274" y1="145" x2="322" y2="145" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)"/>
+<line x1="574" y1="145" x2="622" y2="145" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)"/>
+<text x="450" y="274" text-anchor="middle" font-size="13" font-style="italic" fill="#5a6378">Er dokumenterne gamle eller uenige, bliver svaret det også</text>
+</svg>

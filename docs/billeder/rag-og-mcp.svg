@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker></defs>
+<rect x="2" y="2" width="896" height="336" rx="14" fill="#F4F7FC"/>
+<rect x="30" y="70" width="250" height="150" rx="10" fill="#ffffff" stroke="#d5dff0"/>
+<rect x="30" y="70" width="6" height="150" rx="3" fill="#2484FC"/>
+<text x="50" y="100" font-size="18" font-weight="700" fill="#0C2460">RAG: dokumenter</text>
+<text x="50" y="126" font-size="14" fill="#1E2433">Håndbøger, politikker,</text>
+<text x="50" y="146" font-size="14" fill="#1E2433">vejledninger.</text>
+<text x="50" y="166" font-size="14" fill="#1E2433">Modellen læser og citerer.</text>
+<rect x="620" y="70" width="250" height="150" rx="10" fill="#ffffff" stroke="#d5dff0"/>
+<rect x="620" y="70" width="6" height="150" rx="3" fill="#2484FC"/>
+<text x="640" y="100" font-size="18" font-weight="700" fill="#0C2460">MCP: systemer</text>
+<text x="640" y="126" font-size="14" fill="#1E2433">Ordresystem, kalender,</text>
+<text x="640" y="146" font-size="14" fill="#1E2433">dokumentation.</text>
+<text x="640" y="166" font-size="14" fill="#1E2433">Modellen slår op og handler.</text>
+<circle cx="450" cy="145" r="72" fill="#0C2460"/><text x="450" y="142" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">Modellen</text><text x="450" y="164" text-anchor="middle" font-size="12" fill="#c8d4ee">svarer og beder om</text>
+<line x1="288" y1="145" x2="370" y2="145" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)"/><text x="329.0" y="135.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0C2460">læser</text>
+<line x1="530" y1="145" x2="612" y2="145" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/><text x="571.0" y="135.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0C2460">slår op</text>
+<rect x="200" y="258" width="500" height="54" rx="10" fill="#ffffff" stroke="#2484FC" stroke-dasharray="6 4"/><text x="450" y="282" text-anchor="middle" font-size="15" font-weight="700" fill="#0C2460">Rettigheder, godkendelse og log</text><text x="450" y="302" text-anchor="middle" font-size="13" fill="#5a6378">bestemmer, hvad modellen må. Hverken RAG eller MCP gør det</text>
+<line x1="450" y1="217" x2="450" y2="252" stroke="#2484FC" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

@@ -1,0 +1,6 @@
+Mappen til del 3 i kurset Lær RAG og MCP
+
+opencode.json   Kobler OpenCode til Microsoft Learn MCP-serveren og slår agentens egen adgang til nettet fra
+
+Microsoft Learn MCP-serveren søger i Microsofts officielle dokumentation. Den kræver ikke login og er gratis.
+Læs mere: https://learn.microsoft.com/training/support/mcp

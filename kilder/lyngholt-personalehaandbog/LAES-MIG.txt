@@ -1,0 +1,9 @@
+Mappen til kurset Lær RAG og MCP: Lyngholt Tæpper A/S
+
+personalehaandbog-2026.md   Den gældende personalehåndbog
+personalehaandbog-2024.md   Den gamle personalehåndbog. Den er ikke slettet fra intranettet
+nyhedsbrev-2026-09.txt      Nyhedsbrev om et forsøg med hjemmearbejde i Kommunikation
+it-regler.md                IT-regler, bl.a. om AI-værktøjer
+opencode.json               Får OpenCode til at spørge, før den skriver, og slår nettet fra
+
+Alle navne, satser og regler er opdigtede. Derfor må du gerne bruge de gratis modeller.
