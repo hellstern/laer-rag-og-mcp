@@ -57,3 +57,5 @@ En kobling via MCP er ikke en fast pris. Disse ting gør den dyrere eller billig
 - En MCP-server tilbyder værktøjer. AI'en beder om dem, og programmet udfører dem
 - MCP bestemmer ikke, hvad AI'en må. Det gør rettigheder og godkendelse
 - En kobling hos en kunde kræver svar fra IT, før den kan prissættes og loves
+
+Vil du prøve mere, så tag [Ekstra opgaver til MCP](ekstra-opgaver.md).

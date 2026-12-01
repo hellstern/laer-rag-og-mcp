@@ -65,12 +65,14 @@ nav:
       - Prøv RAG i OpenCode: rag/opencode.md
       - Test svarene med evals: rag/evals.md
       - Når dokumenterne er problemet: rag/dokumenter.md
+      - Ekstra opgaver: rag/ekstra-opgaver.md
   - 3. MCP:
       - mcp/index.md
       - Kobl en MCP-server på OpenCode: mcp/opencode.md
       - Hvad må agenten?: mcp/rettigheder.md
       - MCP i Claude: mcp/claude.md
       - MCP hos kunden: mcp/hos-kunden.md
+      - Ekstra opgaver: mcp/ekstra-opgaver.md
   - 4. Opslag:
       - opslag/index.md
       - Ordliste: opslag/ordliste.md

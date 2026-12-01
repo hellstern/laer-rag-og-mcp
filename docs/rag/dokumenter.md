@@ -33,4 +33,6 @@ I øvelserne har du set, at de fleste fejl ikke kom fra AI'en, men fra dokumente
 - Evals med forventede svar skrevet på forhånd viser, om løsningen holder
 - Fejlen ligger ofte i dokumenterne, og det er kundens ansvar at have styr på dem
 
+Vil du prøve mere, så tag [Ekstra opgaver til RAG](ekstra-opgaver.md).
+
 Næste del: [Hvad er MCP?](../mcp/index.md).
