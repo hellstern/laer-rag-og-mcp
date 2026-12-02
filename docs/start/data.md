@@ -29,4 +29,6 @@ Hos en kunde er spørgsmålene om data en del af opgaven, ikke en detalje:
 !!! info "MCP gør det større"
     Med RAG ser AI'en de dokumenter, I har valgt. Med MCP kan den slå op i et helt system. Alt, hvad den slår op, sendes til modellen. Derfor skal adgangen være så smal som muligt. Det handler [Hvad må agenten?](../mcp/rettigheder.md) om.
 
+Bruger du OpenCode, så læs [Filen opencode.json](opencode-json.md) først.
+
 Næste side: [Hvad er RAG?](../rag/index.md).

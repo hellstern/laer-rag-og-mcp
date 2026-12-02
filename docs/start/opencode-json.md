@@ -1,0 +1,135 @@
+# Filen opencode.json
+
+Bruger du OpenCode på kurset, møder du filen `opencode.json` i begge mapper. Den bestemmer, hvordan OpenCode opfører sig i mappen: hvad agenten må, og hvilke MCP-servere den er koblet på. Her lærer du at læse filen, oprette den og ændre den.
+
+**Tid:** ca. 15 minutter · **Kun til dig, der bruger OpenCode.** Bruger du kun Claude-projektet, kan du springe siden over.
+
+## Hvad filen gør
+
+`opencode.json` er en almindelig tekstfil med indstillinger. Når du åbner en mappe som projekt i OpenCode, læser programmet filen i mappen og bruger indstillingerne i alle samtaler i projektet.
+
+| Uden filen | Med filen fra kurset |
+| --- | --- |
+| Agenten bruger OpenCodes standardindstillinger | Agenten skal spørge, før den ændrer filer |
+| Agenten kan gå på nettet | Agenten kan ikke gå på nettet |
+| Ingen MCP-servere | MCP-serveren `mslearn` er koblet på (kun i `mcp-eksempel`) |
+
+Filen er ikke en instruktion til modellen, som modellen kan vælge at følge. Det er programmet, der læser den og sørger for, at reglerne holdes. Det er derfor, kurset siger, at en regel er et ønske, men en rettighed er en lås.
+
+!!! info "Hvor filen skal ligge"
+    Filen skal ligge direkte i den mappe, du åbner som projekt. Ligger den i en undermappe, eller hedder den noget andet, bliver den ikke brugt. OpenCode accepterer også navnet `opencode.jsonc`, og filen kan ligge i en undermappe, der hedder `.opencode`. På kurset bruger vi kun `opencode.json` direkte i mappen.
+
+## Sådan læser du filen
+
+Filen er skrevet i formatet **JSON**. Det ser teknisk ud, men der er kun fire regler:
+
+| Tegn | Betyder | Eksempel |
+| --- | --- | --- |
+| `{ }` | En samling af indstillinger med navne | `{ "type": "remote" }` |
+| `[ ]` | En liste | `"permissions": [ ... ]` |
+| `" "` | Navne og tekst står altid i dobbelte anførselstegn | `"effect": "deny"` |
+| `,` | Komma mellem hvert element, men **ikke** efter det sidste | Se nedenfor |
+
+Her er filen fra mappen `lyngholt-personalehaandbog`:
+
+```json
+{
+  "$schema": "https://opencode.ai/config.json",
+  "permissions": [
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "*", "effect": "deny" },
+    { "action": "webfetch", "resource": "*", "effect": "deny" },
+    { "action": "websearch", "resource": "*", "effect": "deny" }
+  ]
+}
+```
+
+| Linje | Betyder |
+| --- | --- |
+| `"$schema"` | Fortæller, hvilket format filen følger. Gør, at nogle editorer kan finde fejl i filen. Lad den stå |
+| `"permissions"` | Listen over rettigheder. Hver linje er én regel |
+| `"action"` | Hvad reglen handler om: `edit` er at ændre filer, `shell` er at køre kommandoer, `webfetch` er at hente en side på nettet, `websearch` er at søge på nettet |
+| `"resource"` | Hvad reglen gælder for. `*` betyder alt |
+| `"effect"` | `allow` betyder, at agenten må. `ask` betyder, at den skal spørge dig. `deny` betyder, at den ikke må |
+
+Reglerne læses oppefra og ned, og **den sidste regel, der passer, vinder**. Det bruger du, når du vil slå noget fra generelt og kun åbne for én ting. Se f.eks. opgave 5 i [Ekstra opgaver til RAG](../rag/ekstra-opgaver.md).
+
+Filen i mappen `mcp-eksempel` har de samme rettigheder plus en del, der hedder `"mcp"`. Den er forklaret linje for linje på [Kobl en MCP-server på OpenCode](../mcp/opencode.md).
+
+## Sådan opretter du filen
+
+Filen ligger allerede i zip-filerne til kurset, så du behøver ikke at oprette den. Men hos en kunde, eller i dine egne mapper, skal du kunne gøre det selv.
+
+=== "Windows"
+
+    1. Åbn **Notesblok**.
+    2. Indsæt indholdet, f.eks. filen fra Lyngholt-mappen ovenfor.
+    3. Vælg **Filer** og **Gem som**.
+    4. Vælg mappen, du vil åbne i OpenCode.
+    5. Vælg **Alle filer (\*.\*)** under **Filtype**. Ellers gemmer Notesblok filen som `opencode.json.txt`.
+    6. Skriv `opencode.json` som filnavn, vælg **UTF-8** under **Kodning**, og gem.
+
+    Kan du ikke se, om filen hedder `.json` eller `.json.txt`, så slå filtypenavne til i Stifinder under **Vis** og **Filtypenavne**.
+
+=== "Mac"
+
+    1. Åbn **TextEdit**.
+    2. Vælg **Formater** og **Lav til ren tekst**. Ellers gemmer TextEdit filen med formatering, og så virker den ikke.
+    3. Indsæt indholdet, f.eks. filen fra Lyngholt-mappen ovenfor.
+    4. Vælg **Arkiv** og **Gem**, og vælg mappen, du vil åbne i OpenCode.
+    5. Skriv `opencode.json` som navn. Spørger TextEdit, om du vil bruge `.json` eller `.txt`, så vælg `.json`.
+
+    TextEdit kan finde på at lave anførselstegn om til "krøllede" anførselstegn, mens du skriver. Så virker filen ikke. Indsæt derfor teksten i stedet for at skrive den, eller slå **Smarte anførselstegn** fra under **Rediger** og **Erstatninger**.
+
+!!! tip "Brug en editor, hvis du har en"
+    Har du Visual Studio Code eller en anden editor til kode, så brug den. Den farver filen, så fejl er lettere at se, og den bruger linjen `$schema` til at markere indstillinger, der er skrevet forkert.
+
+## Sådan ændrer du filen
+
+Kurset beder dig flere gange tilføje en regel. Gør det sådan:
+
+1. **Tag en kopi først.** Kopiér filen, og kald kopien f.eks. `opencode-kopi.json`. Så kan du altid gå tilbage. Du kan også pakke zip-filen ud igen.
+2. **Luk OpenCode.**
+3. **Åbn filen** i Notesblok, TextEdit eller din editor.
+4. **Tilføj reglen** sidst i listen under `permissions`. Husk kommaet efter reglen før.
+5. **Gem filen**, og åbn OpenCode igen.
+6. **Tjek, at ændringen virker.** Står der en MCP-server i filen, så skriv `/mcps`. Har du ændret en rettighed, så bed agenten gøre noget, reglen gælder for, og se, om den spørger eller bliver afvist.
+
+### Kommaet er den typiske fejl
+
+Sådan ser listen ud, når du har tilføjet en regel sidst. Læg mærke til kommaet efter `websearch`-reglen, der før var den sidste:
+
+```json
+  "permissions": [
+    { "action": "edit", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "*", "effect": "deny" },
+    { "action": "webfetch", "resource": "*", "effect": "deny" },
+    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "mslearn_*", "resource": "*", "effect": "ask" }
+  ]
+```
+
+| Fejl | Sådan ser det ud |
+| --- | --- |
+| Komma mangler | `"deny" }` og så en ny linje med `{` uden komma imellem |
+| Komma for meget | `"ask" },` på den sidste linje lige før `]` |
+| Forkerte anførselstegn | `“deny”` i stedet for `"deny"`. Sker tit i TextEdit og Word |
+| Forkert stavet | `"permission"` i stedet for `"permissions"`, eller `"Deny"` med stort |
+
+Er filen ødelagt, kan OpenCode ikke bruge den. Så virker reglerne eller MCP-serveren ikke, eller du får en fejl, når du åbner projektet. Sammenlign med eksemplerne på siden, eller start forfra med kopien.
+
+!!! warning "Lad ikke agenten rette sine egne rettigheder uden at se efter"
+    Agenten kan godt ændre `opencode.json`, hvis du beder den om det. Med reglen `edit` sat til `ask` spørger den først. Læs ændringen, før du godkender. En agent, der må rette i sine egne rettigheder, kan give sig selv mere adgang. Det gælder også, hvis en tekst i et dokument prøver at få den til det.
+
+## Filen for hele computeren
+
+Den fil, du lægger i en mappe, gælder kun for den mappe. OpenCode kan også have en fil, der gælder alle projekter på din computer. Den ligger i mappen `.config/opencode` i din hjemmemappe.
+
+Har du begge filer, slår OpenCode dem sammen. Står den samme indstilling i begge, vinder filen i projektmappen. Det er derfor, kurset lægger reglerne i mappen: Så ved du præcis, hvad der gælder, når du åbner den.
+
+!!! abstract "Det vigtigste"
+    - `opencode.json` ligger i projektmappen og bestemmer, hvad agenten må, og hvilke MCP-servere den er koblet på
+    - Programmet håndhæver reglerne. Det er ikke noget, modellen kan vælge at se bort fra
+    - Tag en kopi, ret, gem, og åbn OpenCode igen. Tjek kommaerne
+
+Næste side: [Hvad er RAG?](../rag/index.md).

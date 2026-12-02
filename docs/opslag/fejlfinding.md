@@ -24,7 +24,7 @@
 | `mslearn` står som ikke forbundet | Tjek din internetforbindelse. Et firmanetværk kan blokere forbindelsen, så prøv dit eget net |
 | `mslearn` beder om login | Tjek, at `"oauth": false` står i filen |
 | Agenten bruger ikke serveren | Skriv i opgaven: "Brug mslearn til at finde svaret." Nogle gratis modeller er dårlige til at bruge værktøjer, så prøv en anden |
-| Filen virker ikke efter en rettelse | Et komma for meget eller for lidt ødelægger filen. Sammenlign med eksemplet, eller pak zip-filen ud igen |
+| Filen virker ikke efter en rettelse | Et komma for meget eller for lidt ødelægger filen. Se [Filen opencode.json](../start/opencode-json.md), eller pak zip-filen ud igen |
 | Notesblok har gemt filen som `opencode.json.txt` | Vælg **Alle filer** under filtype, når du gemmer, og tjek filnavnet |
 
 ## Når intet virker

@@ -39,6 +39,8 @@ Hent [mcp-eksempel.zip](../filer/mcp-eksempel.zip), og pak den ud, f.eks. i din 
 | `"codemode": false` | Værktøjerne vises hver for sig, så du kan se, hvilket agenten bruger |
 | `permissions` | Agenten må ikke selv gå på nettet. Den kan kun bruge MCP-serveren |
 
+Er du ny i filen, så læs [Filen opencode.json](../start/opencode-json.md) først.
+
 `webfetch` og `websearch` er slået fra med vilje. Så ved du, at det, agenten finder, kommer fra MCP-serveren og ikke fra en almindelig websøgning.
 
 ## Trin 2: Åbn mappen, og tjek forbindelsen

@@ -59,6 +59,7 @@ nav:
       - start/index.md
       - "Casen: Lyngholt Tæpper": start/casen.md
       - Dine data: start/data.md
+      - Filen opencode.json: start/opencode-json.md
   - 2. RAG:
       - rag/index.md
       - Prøv RAG i et Claude-projekt: rag/claude-projekt.md
