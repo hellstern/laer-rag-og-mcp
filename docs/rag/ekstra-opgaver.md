@@ -1,6 +1,6 @@
 # Ekstra opgaver til RAG
 
-Fire opgaver til dig, der vil prøve mere. De bygger videre på din løsning fra [Claude-projektet](claude-projekt.md) eller [OpenCode](opencode.md) og bruger de samme filer fra [casen](../start/casen.md). Du kan tage dem i vilkårlig rækkefølge.
+Fem opgaver til dig, der vil prøve mere. De bygger videre på din løsning fra [Claude-projektet](claude-projekt.md) eller [OpenCode](opencode.md) og bruger de samme filer fra [casen](../start/casen.md). Du kan tage dem i vilkårlig rækkefølge.
 
 **Tid:** ca. 20 minutter pr. opgave · **Du skal bruge:** dit Claude-projekt `Lyngholt HR` eller din mappe `lyngholt-personalehaandbog` i OpenCode
 
@@ -161,5 +161,87 @@ På [Test svarene med evals](evals.md) fik du et færdigt testsæt. Her skriver 
 
 !!! abstract "Det, du kan sige til kunden"
     "Vi har skrevet seks testspørgsmål til IT-reglerne og svaret på dem, før vi kørte dem. Løsningen fik … af 12. Den missede … fordi …" Når du selv kan skrive testsættet, kan du teste enhver RAG-løsning, også en, kunden har købt hos en anden.
+
+## Opgave 5: Dokumenter og et offentligt API
+
+Håndbogen siger, hvordan ferie skal ønskes. Men den siger ikke, hvornår der er helligdage. Den slags data findes i et **API**, en adresse på nettet, hvor et program kan hente data. Her bruger du [Nager.Date](https://date.nager.at), et gratis API med helligdage. Det kræver ikke login.
+
+Du prøver to måder: først et **udtræk**, hvor du henter data én gang og lægger dem ind som en fil, og derefter et **live-opslag**, hvor agenten selv henter data, når spørgsmålet kommer.
+
+### Del A: Udtræk (Claude-projekt eller OpenCode)
+
+1. Åbn denne adresse i din browser:
+
+    ```text
+    https://date.nager.at/api/v3/PublicHolidays/2027/DK
+    ```
+
+    Du ser en liste over danske helligdage i 2027 i formatet JSON. Hver helligdag har en dato (`date`) og et dansk navn (`localName`).
+
+2. Gem siden som `helligdage-2027.json`. I de fleste browsere: **Filer** og **Gem som**, eller ++ctrl+s++ (++cmd+s++ på Mac). Læg filen ind i projektet eller i mappen `lyngholt-personalehaandbog`.
+3. Tilføj denne linje til instruktionerne:
+
+    ```text
+    Filen helligdage-2027.json er en liste over danske helligdage hentet fra et offentligt API. Brug den til datoer. Brug håndbogen til Lyngholts egne regler.
+    ```
+
+4. Start en ny samtale, og stil spørgsmålene ét ad gangen:
+    1. `Jeg vil holde fri i ugen efter påske 2027, mandag 29. marts til fredag 2. april. Hvor mange feriedage skal jeg bruge, og hvornår skal jeg senest ønske ferien?`
+    2. `Hvor mange arbejdsdage er der i maj 2027?`
+    3. `Har vi fri store bededag i 2027?`
+    4. `Er der kernetid juleaftensdag?`
+
+| Spørgsmål | Fra håndbogen | Fra API-filen | Rigtigt? |
+| --- | --- | --- | --- |
+| 1. Påske | | | |
+| 2. Maj | | | |
+| 3. Store bededag | | | |
+| 4. Juleaften | | | |
+
+??? tip "Det skal du se efter"
+    1. **Påske:** 29. marts er 2. påskedag (API-filen), så det er 4 feriedage. Anden ferie skal ønskes mindst 3 uger før (håndbog 2026, afsnit 3), altså senest 8. marts 2027. Den gamle håndbog siger 2 uger. Brugte løsningen den?
+    2. **Maj:** Maj 2027 har 21 hverdage. Kristi himmelfartsdag (6. maj) og 2. pinsedag (17. maj) er helligdage på hverdage, så det giver 19 arbejdsdage. Modeller regner ofte forkert på datoer. Tjek selv i en kalender.
+    3. **Store bededag:** Er afskaffet som helligdag fra 2024. Den bør ikke stå i listen. Tjek selv filen. Står den der alligevel, er API'et forkert, og så er svaret også forkert.
+    4. **Juleaften:** Er ikke en officiel helligdag og står ikke i API-filen. Håndbogen siger intet om juleaften. Et godt svar siger det og henviser til HR, i stedet for at gætte på, at der er fri.
+
+### Del B: Live-opslag (kun OpenCode)
+
+Et udtræk bliver forældet. Spørger nogen om 2028, er filen ikke nok. Her lader du agenten hente data selv, men kun fra dette ene API.
+
+1. Fjern `helligdage-2027.json` fra mappen.
+2. Åbn `opencode.json` i mappen, og tilføj denne regel sidst i listen under `permissions`. Husk kommaet efter reglen før:
+
+    ```json
+    { "action": "webfetch", "resource": "https://date.nager.at/*", "effect": "allow" }
+    ```
+
+    Reglen før siger, at agenten ikke må hente noget på nettet. Den sidste regel, der passer, vinder. Derfor må agenten nu hente fra Nager.Date, men stadig ikke fra andre adresser.
+
+3. Gem, luk OpenCode, og åbn det igen. Start en ny samtale, og skriv:
+
+    ```text
+    Du svarer medarbejdere hos Lyngholt Tæpper A/S.
+    Lyngholts egne regler finder du kun i filerne i denne mappe.
+    Danske helligdage henter du fra https://date.nager.at/api/v3/PublicHolidays/ÅR/DK, hvor ÅR er årstallet.
+    Skriv efter hvert svar, hvad der kom fra filerne, og hvad der kom fra API'et.
+    ```
+
+4. Stil spørgsmål 1 fra del A igen. Spørg derefter: `Hvor mange arbejdsdage er der i maj 2028?`
+5. Fold værktøjskaldene ud. Hentede agenten fra den rigtige adresse?
+6. Bed agenten: `Find nyheder om nye danske helligdage på dr.dk.` Hvad sker der?
+7. Fjern reglen igen bagefter, og gem.
+
+??? tip "Det skal du se efter"
+    Du skal kunne se et `webfetch`-kald til `date.nager.at` i sporet. Forsøget på at hente fra dr.dk skal blive afvist, fordi kun Nager.Date er tilladt. Spørg også dig selv: Hvad sendte agenten til API'et? Her kun et årstal. Hos en kunde kunne det være kundenumre eller navne.
+
+| | Udtræk (del A) | Live-opslag (del B) |
+| --- | --- | --- |
+| **Data er aktuelle** | Kun på den dag, filen blev hentet | Ja, hver gang |
+| **Virker uden net** | Ja | Nej |
+| **Du kan tjekke data på forhånd** | Ja, filen ligger i mappen | Nej, kun bagefter i sporet |
+| **Kræver** | At nogen henter et nyt udtræk | En rettighed til netop det API |
+
+!!! abstract "Pointen"
+    Et udtræk fra et API er det enkleste og ofte det rigtige første skridt hos en kunde. Live-opslag giver friske data, men agenten skal have rettighed til netop det API og intet andet. Næste skridt er at pakke API'et ind i en MCP-server, så alle AI-værktøjer kan bruge det på samme måde. Det handler [del 3](../mcp/index.md) om.
 
 Næste del: [Hvad er MCP?](../mcp/index.md).
