@@ -71,6 +71,7 @@ nav:
       - mcp/index.md
       - Kobl en MCP-server på OpenCode: mcp/opencode.md
       - Hvad må agenten?: mcp/rettigheder.md
+      - "Demo: Havegrejs kundeservice-agent": mcp/demo.md
       - MCP i Claude: mcp/claude.md
       - MCP hos kunden: mcp/hos-kunden.md
       - Ekstra opgaver: mcp/ekstra-opgaver.md

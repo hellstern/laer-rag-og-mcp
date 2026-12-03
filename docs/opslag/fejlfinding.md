@@ -27,6 +27,10 @@
 | Filen virker ikke efter en rettelse | Et komma for meget eller for lidt ødelægger filen. Se [Filen opencode.json](../start/opencode-json.md), eller pak zip-filen ud igen |
 | Notesblok har gemt filen som `opencode.json.txt` | Vælg **Alle filer** under filtype, når du gemmer, og tjek filnavnet |
 
+## Demoen med Havegrej
+
+Se [Hvis noget går galt](../mcp/demo.md#hvis-noget-gar-galt) på siden med demoen.
+
 ## Når intet virker
 
 Pak zip-filen ud igen i en ny mappe, og start forfra. Se også [Fejlfinding](https://hellstern.github.io/laer-opencode/opslag/fejlfinding/) i Lær OpenCode.

@@ -1,0 +1,5262 @@
+[
+  {
+    "ordrenr": "HG-2026-120333",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Anne Madsen",
+      "email": "anne.madsen@eksempel.dk",
+      "adresse": "Skovbrynet 26, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 4198,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF89696959DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120336",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Maja Møller",
+      "email": "maja.moeller@eksempel.dk",
+      "adresse": "Solsikkevej 76, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF97909024DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120342",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Bente Olsen",
+      "email": "bente.olsen@eksempel.dk",
+      "adresse": "Rosenvænget 80, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 4598,
+    "fragtfirma": "FynFragt",
+    "status": "Pakket",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120381",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Torben Madsen",
+      "email": "torben.madsen@eksempel.dk",
+      "adresse": "Engvej, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 5198,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF11305270DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120397",
+    "bestilt_dage_siden": 8,
+    "kunde": {
+      "navn": "Lars Møller",
+      "email": "lars.moeller@eksempel.dk",
+      "adresse": "Lærkevej 37, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 4427,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 7,
+    "trackingnr": "FF53568623DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120403",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Maja Mortensen",
+      "email": "maja.mortensen@eksempel.dk",
+      "adresse": "Lærkevej 51, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 3588,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF61327052DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120414",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Peter Pedersen",
+      "email": "peter.pedersen@eksempel.dk",
+      "adresse": "Engvej 65, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 487,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF16545298DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120447",
+    "bestilt_dage_siden": 20,
+    "kunde": {
+      "navn": "Karina Andersen",
+      "email": "karina.andersen@eksempel.dk",
+      "adresse": "Strandvejen 30, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 4227,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 19,
+    "trackingnr": "FF20326611DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120470",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Jens Olsen",
+      "email": "jens.olsen@eksempel.dk",
+      "adresse": "Solsikkevej 52, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF56807862DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120474",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Erik Jensen",
+      "email": "erik.jensen@eksempel.dk",
+      "adresse": "Strandvejen 70, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 628,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF26702641DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120513",
+    "bestilt_dage_siden": 22,
+    "kunde": {
+      "navn": "Henrik Lund",
+      "email": "henrik.lund@eksempel.dk",
+      "adresse": "Egevænget 21, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 21,
+    "trackingnr": "FF84661144DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120527",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Jørgen Sørensen",
+      "email": "joergen.soerensen@eksempel.dk",
+      "adresse": "Birkevej 54, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 799,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF53331944DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120547",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Henrik Petersen",
+      "email": "henrik.petersen@eksempel.dk",
+      "adresse": "Egevænget 46, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 498,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF12214474DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120581",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Lars Olsen",
+      "email": "lars.olsen@eksempel.dk",
+      "adresse": "Egevænget 26, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 599,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF61166221DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120602",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Jens Thomsen",
+      "email": "jens.thomsen@eksempel.dk",
+      "adresse": "Birkevej 77, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7898,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF97501103DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120606",
+    "bestilt_dage_siden": 29,
+    "kunde": {
+      "navn": "Anne Poulsen",
+      "email": "anne.poulsen@eksempel.dk",
+      "adresse": "Rosenvænget 28, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4298,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 28,
+    "trackingnr": "FF21833584DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120612",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Mette Hansen",
+      "email": "mette.hansen@eksempel.dk",
+      "adresse": "Birkevej 6, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 1148,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF40742943DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120621",
+    "bestilt_dage_siden": 0,
+    "kunde": {
+      "navn": "Søren Pedersen",
+      "email": "soeren.pedersen@eksempel.dk",
+      "adresse": "Egevænget 41, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 1847,
+    "fragtfirma": "FynFragt",
+    "status": "Modtaget",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120649",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Niels Hansen",
+      "email": "niels.hansen@eksempel.dk",
+      "adresse": "Strandvejen 33, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 1148,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF49509507DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120671",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Camilla Rasmussen",
+      "email": "camilla.rasmussen@eksempel.dk",
+      "adresse": "Havevej 45, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 8498,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 26,
+    "trackingnr": "FF88221755DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120708",
+    "bestilt_dage_siden": 4,
+    "kunde": {
+      "navn": "Kim Lund",
+      "email": "kim.lund@eksempel.dk",
+      "adresse": "Engvej 30, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 2999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 3,
+    "trackingnr": "FF93130691DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120735",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Torben Poulsen",
+      "email": "torben.poulsen@eksempel.dk",
+      "adresse": "Havevej 69, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 588,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF63837460DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120761",
+    "bestilt_dage_siden": 23,
+    "kunde": {
+      "navn": "Niels Larsen",
+      "email": "niels.larsen@eksempel.dk",
+      "adresse": "Rosenvænget 77, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 4887,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 22,
+    "trackingnr": "FF19012329DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120772",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Lars Jensen",
+      "email": "lars.jensen@eksempel.dk",
+      "adresse": "Kløvermarken 63, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF48790310DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120802",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Tina Sørensen",
+      "email": "tina.soerensen@eksempel.dk",
+      "adresse": "Engvej 47, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 5797,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF89938336DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120807",
+    "bestilt_dage_siden": 19,
+    "kunde": {
+      "navn": "Rikke Jørgensen",
+      "email": "rikke.joergensen@eksempel.dk",
+      "adresse": "Strandvejen 45, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 2999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 18,
+    "trackingnr": "FF13417756DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120822",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Lars Nielsen",
+      "email": "lars.nielsen@eksempel.dk",
+      "adresse": "Lærkevej 63, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 5298,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF40671156DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-120841",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Erik Sørensen",
+      "email": "erik.soerensen@eksempel.dk",
+      "adresse": "Rosenvænget 31, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF69436609DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120846",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Maja Madsen",
+      "email": "maja.madsen@eksempel.dk",
+      "adresse": "Lærkevej 30, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 899,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF36850961DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120883",
+    "bestilt_dage_siden": 23,
+    "kunde": {
+      "navn": "Henrik Andersen",
+      "email": "henrik.andersen@eksempel.dk",
+      "adresse": "Engvej 60, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 4098,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 22,
+    "trackingnr": "FF61202694DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120913",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Kasper Møller",
+      "email": "kasper.moeller@eksempel.dk",
+      "adresse": "Havevej 26, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 937,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF76025460DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120945",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Karina Thomsen",
+      "email": "karina.thomsen@eksempel.dk",
+      "adresse": "Havevej 22, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 1199,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF46991063DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-120972",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Ole Nielsen",
+      "email": "ole.nielsen@eksempel.dk",
+      "adresse": "Strandvejen 77, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF12847390DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121000",
+    "bestilt_dage_siden": 29,
+    "kunde": {
+      "navn": "Erik Pedersen",
+      "email": "erik.pedersen@eksempel.dk",
+      "adresse": "Solsikkevej 61, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 8627,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 28,
+    "trackingnr": "FF45358381DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121023",
+    "bestilt_dage_siden": 30,
+    "kunde": {
+      "navn": "Peter Jørgensen",
+      "email": "peter.joergensen@eksempel.dk",
+      "adresse": "Strandvejen 52, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 4128,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 29,
+    "trackingnr": "FF12740520DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121057",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Jens Jensen",
+      "email": "jens.jensen@eksempel.dk",
+      "adresse": "Engvej 28, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 11597,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121068",
+    "bestilt_dage_siden": 19,
+    "kunde": {
+      "navn": "Louise Larsen",
+      "email": "louise.larsen@eksempel.dk",
+      "adresse": "Skovbrynet 56, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 18,
+    "trackingnr": "FF33492470DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121077",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Kim Christensen",
+      "email": "kim.christensen@eksempel.dk",
+      "adresse": "Birkevej 20, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7598,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF36627485DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121095",
+    "bestilt_dage_siden": 22,
+    "kunde": {
+      "navn": "Jens Pedersen",
+      "email": "jens.pedersen@eksempel.dk",
+      "adresse": "Lærkevej 47, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 21,
+    "trackingnr": "FF44871485DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121101",
+    "bestilt_dage_siden": 8,
+    "kunde": {
+      "navn": "Karina Johansen",
+      "email": "karina.johansen@eksempel.dk",
+      "adresse": "Egevænget 63, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 3898,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 7,
+    "trackingnr": "FF20098345DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121135",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Jørgen Olsen",
+      "email": "joergen.olsen@eksempel.dk",
+      "adresse": "Kirkevej 53, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 4448,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF65708011DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121151",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Henrik Poulsen",
+      "email": "henrik.poulsen@eksempel.dk",
+      "adresse": "Strandvejen 61, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 8847,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF77625184DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121169",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Susanne Madsen",
+      "email": "susanne.madsen@eksempel.dk",
+      "adresse": "Engvej 40, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF60209794DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121186",
+    "bestilt_dage_siden": 9,
+    "kunde": {
+      "navn": "Thomas Madsen",
+      "email": "thomas.madsen@eksempel.dk",
+      "adresse": "Solsikkevej 22, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7428,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 8,
+    "trackingnr": "FF29963177DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121209",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Camilla Nielsen",
+      "email": "camilla.nielsen@eksempel.dk",
+      "adresse": "Havevej 80, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 1199,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF41599597DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121233",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Mette Pedersen",
+      "email": "mette.pedersen@eksempel.dk",
+      "adresse": "Rosenvænget 11, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 4348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF85944672DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121251",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Lone Madsen",
+      "email": "lone.madsen@eksempel.dk",
+      "adresse": "Engvej 53, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7428,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF11857097DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121270",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Ole Poulsen",
+      "email": "ole.poulsen@eksempel.dk",
+      "adresse": "Kløvermarken 29, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF87820121DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121305",
+    "bestilt_dage_siden": 29,
+    "kunde": {
+      "navn": "Niels Sørensen",
+      "email": "niels.soerensen@eksempel.dk",
+      "adresse": "Egevænget 4, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 3598,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 28,
+    "trackingnr": "FF16783014DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121321",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Camilla Johansen",
+      "email": "camilla.johansen@eksempel.dk",
+      "adresse": "Birkevej 36, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1748,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF44111186DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121348",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Søren Christensen",
+      "email": "soeren.christensen@eksempel.dk",
+      "adresse": "Havevej 10, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 4298,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF83868671DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121371",
+    "bestilt_dage_siden": 29,
+    "kunde": {
+      "navn": "Erik Sørensen",
+      "email": "erik.soerensen@eksempel.dk",
+      "adresse": "Birkevej 61, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 1898,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 28,
+    "trackingnr": "FF77944753DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121399",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Niels Andersen",
+      "email": "niels.andersen@eksempel.dk",
+      "adresse": "Skovbrynet 21, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 948,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF90455498DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121419",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Mette Andersen",
+      "email": "mette.andersen@eksempel.dk",
+      "adresse": "Havevej 69, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1248,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF40338573DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121434",
+    "bestilt_dage_siden": 9,
+    "kunde": {
+      "navn": "Lone Møller",
+      "email": "lone.moeller@eksempel.dk",
+      "adresse": "Solsikkevej 52, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4088,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 8,
+    "trackingnr": "FF91019363DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121473",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Niels Hansen",
+      "email": "niels.hansen@eksempel.dk",
+      "adresse": "Egevænget 37, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF96748991DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121508",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Niels Kristensen",
+      "email": "niels.kristensen@eksempel.dk",
+      "adresse": "Kirkevej 4, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 988,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF14793989DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121544",
+    "bestilt_dage_siden": 9,
+    "kunde": {
+      "navn": "Anne Pedersen",
+      "email": "anne.pedersen@eksempel.dk",
+      "adresse": "Kløvermarken 53, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 8,
+    "trackingnr": "FF25029350DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121571",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Maja Pedersen",
+      "email": "maja.pedersen@eksempel.dk",
+      "adresse": "Engvej 5, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 4298,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF17027100DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121579",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Rikke Kristensen",
+      "email": "rikke.kristensen@eksempel.dk",
+      "adresse": "Engvej 51, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 5197,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF55625190DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121607",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Hanne Sørensen",
+      "email": "hanne.soerensen@eksempel.dk",
+      "adresse": "Solsikkevej 51, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF99802525DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121630",
+    "bestilt_dage_siden": 19,
+    "kunde": {
+      "navn": "Frederik Lund",
+      "email": "frederik.lund@eksempel.dk",
+      "adresse": "Lærkevej 21, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 799,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 18,
+    "trackingnr": "FF80234565DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121658",
+    "bestilt_dage_siden": 5,
+    "kunde": {
+      "navn": "Lars Thomsen",
+      "email": "lars.thomsen@eksempel.dk",
+      "adresse": "Birkevej 78, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 4,
+    "trackingnr": "FF71859893DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121695",
+    "bestilt_dage_siden": 20,
+    "kunde": {
+      "navn": "Ole Poulsen",
+      "email": "ole.poulsen@eksempel.dk",
+      "adresse": "Strandvejen 26, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 648,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 19,
+    "trackingnr": "FF43177541DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121711",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Kasper Nielsen",
+      "email": "kasper.nielsen@eksempel.dk",
+      "adresse": "Kløvermarken 27, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 178,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF48462362DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121726",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Rikke Petersen",
+      "email": "rikke.petersen@eksempel.dk",
+      "adresse": "Birkevej 38, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7898,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF48706786DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121735",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Hanne Poulsen",
+      "email": "hanne.poulsen@eksempel.dk",
+      "adresse": "Havevej 28, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 599,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF62998197DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121756",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Jens Jørgensen",
+      "email": "jens.joergensen@eksempel.dk",
+      "adresse": "Lærkevej 53, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3588,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF20890047DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121780",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Frederik Thomsen",
+      "email": "frederik.thomsen@eksempel.dk",
+      "adresse": "Havevej 11, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 477,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF46047545DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121791",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Kasper Rasmussen",
+      "email": "kasper.rasmussen@eksempel.dk",
+      "adresse": "Rosenvænget 71, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 8098,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF76434658DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121810",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Mette Olsen",
+      "email": "mette.olsen@eksempel.dk",
+      "adresse": "Kløvermarken 14, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 3628,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF60673657DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121844",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Susanne Hansen",
+      "email": "susanne.hansen@eksempel.dk",
+      "adresse": "Solsikkevej 60, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3628,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF27573329DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121881",
+    "bestilt_dage_siden": 0,
+    "kunde": {
+      "navn": "Jørgen Pedersen",
+      "email": "joergen.pedersen@eksempel.dk",
+      "adresse": "Birkevej 27, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 498,
+    "fragtfirma": "FynFragt",
+    "status": "Modtaget",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121917",
+    "bestilt_dage_siden": 4,
+    "kunde": {
+      "navn": "Torben Christensen",
+      "email": "torben.christensen@eksempel.dk",
+      "adresse": "Solsikkevej 34, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 498,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 3,
+    "trackingnr": "FF68820983DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121946",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Hanne Kristensen",
+      "email": "hanne.kristensen@eksempel.dk",
+      "adresse": "Lærkevej 10, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 1798,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF74093683DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-121973",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Susanne Pedersen",
+      "email": "susanne.pedersen@eksempel.dk",
+      "adresse": "Engvej 75, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1898,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF13510496DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-121981",
+    "bestilt_dage_siden": 9,
+    "kunde": {
+      "navn": "Ole Andersen",
+      "email": "ole.andersen@eksempel.dk",
+      "adresse": "Solsikkevej 44, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 1698,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 8,
+    "trackingnr": "FF59174815DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122012",
+    "bestilt_dage_siden": 22,
+    "kunde": {
+      "navn": "Karina Petersen",
+      "email": "karina.petersen@eksempel.dk",
+      "adresse": "Kløvermarken 70, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 1698,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 21,
+    "trackingnr": "FF65089579DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122037",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Maja Møller",
+      "email": "maja.moeller@eksempel.dk",
+      "adresse": "Bøgealle 13, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 5097,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF74502805DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122055",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Frederik Sørensen",
+      "email": "frederik.soerensen@eksempel.dk",
+      "adresse": "Egevænget 36, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 1028,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF85242421DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122091",
+    "bestilt_dage_siden": 8,
+    "kunde": {
+      "navn": "Søren Møller",
+      "email": "soeren.moeller@eksempel.dk",
+      "adresse": "Kløvermarken 73, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 7798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 7,
+    "trackingnr": "FF40858020DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122124",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Anne Olsen",
+      "email": "anne.olsen@eksempel.dk",
+      "adresse": "Lærkevej 4, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 6498,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF68642082DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122137",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Pernille Thomsen",
+      "email": "pernille.thomsen@eksempel.dk",
+      "adresse": "Bøgealle 30, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 1328,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF14185018DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122148",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Søren Poulsen",
+      "email": "soeren.poulsen@eksempel.dk",
+      "adresse": "Solsikkevej 55, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 398,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 17,
+    "trackingnr": "FF94016184DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122175",
+    "bestilt_dage_siden": 8,
+    "kunde": {
+      "navn": "Jørgen Hansen",
+      "email": "joergen.hansen@eksempel.dk",
+      "adresse": "Kirkevej 15, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 2999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 7,
+    "trackingnr": "FF86093864DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122188",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Lone Olsen",
+      "email": "lone.olsen@eksempel.dk",
+      "adresse": "Strandvejen 30, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1648,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF31682677DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122199",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Tina Christensen",
+      "email": "tina.christensen@eksempel.dk",
+      "adresse": "Kløvermarken 27, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF54607346DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122204",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Susanne Poulsen",
+      "email": "susanne.poulsen@eksempel.dk",
+      "adresse": "Havevej 1, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 2498,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF36406457DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122217",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Karina Møller",
+      "email": "karina.moeller@eksempel.dk",
+      "adresse": "Strandvejen 31, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 8098,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 17,
+    "trackingnr": "FF97220866DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122251",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Ida Olsen",
+      "email": "ida.olsen@eksempel.dk",
+      "adresse": "Engvej 29, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 5647,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF81194978DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122270",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Frederik Olsen",
+      "email": "frederik.olsen@eksempel.dk",
+      "adresse": "Rosenvænget 54, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF22430129DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122287",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Hanne Pedersen",
+      "email": "hanne.pedersen@eksempel.dk",
+      "adresse": "Engvej 31, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF75654822DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122316",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Pernille Pedersen",
+      "email": "pernille.pedersen@eksempel.dk",
+      "adresse": "Lærkevej 77, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 8198,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF56601589DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122339",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Peter Petersen",
+      "email": "peter.petersen@eksempel.dk",
+      "adresse": "Kløvermarken 39, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 3437,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF12874147DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122375",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Niels Olsen",
+      "email": "niels.olsen@eksempel.dk",
+      "adresse": "Skovbrynet 62, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF20113204DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122387",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Karina Olsen",
+      "email": "karina.olsen@eksempel.dk",
+      "adresse": "Havevej 64, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF60827882DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122409",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Frederik Pedersen",
+      "email": "frederik.pedersen@eksempel.dk",
+      "adresse": "Engvej 31, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 728,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF61276969DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122422",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Søren Lund",
+      "email": "soeren.lund@eksempel.dk",
+      "adresse": "Havevej 72, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 398,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF53243635DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122436",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Kim Larsen",
+      "email": "kim.larsen@eksempel.dk",
+      "adresse": "Kløvermarken 15, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF64513025DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122452",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Lars Kristensen",
+      "email": "lars.kristensen@eksempel.dk",
+      "adresse": "Solsikkevej 80, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1648,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF40176954DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122485",
+    "bestilt_dage_siden": 23,
+    "kunde": {
+      "navn": "Niels Johansen",
+      "email": "niels.johansen@eksempel.dk",
+      "adresse": "Engvej 6, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 527,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 22,
+    "trackingnr": "FF62962011DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122490",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Thomas Jørgensen",
+      "email": "thomas.joergensen@eksempel.dk",
+      "adresse": "Egevænget 37, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 888,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF89909207DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122496",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Birgit Petersen",
+      "email": "birgit.petersen@eksempel.dk",
+      "adresse": "Egevænget 2, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 4448,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122526",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Mette Nielsen",
+      "email": "mette.nielsen@eksempel.dk",
+      "adresse": "Skovbrynet 27, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 2797,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF97878898DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122566",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Niels Petersen",
+      "email": "niels.petersen@eksempel.dk",
+      "adresse": "Egevænget 65, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 1798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF99626969DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122590",
+    "bestilt_dage_siden": 8,
+    "kunde": {
+      "navn": "Kasper Rasmussen",
+      "email": "kasper.rasmussen@eksempel.dk",
+      "adresse": "Skovbrynet 11, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 7,
+    "trackingnr": "FF31145149DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122620",
+    "bestilt_dage_siden": 0,
+    "kunde": {
+      "navn": "Lone Møller",
+      "email": "lone.moeller@eksempel.dk",
+      "adresse": "Kløvermarken 67, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 4147,
+    "fragtfirma": "FynFragt",
+    "status": "Modtaget",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122659",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Ole Lund",
+      "email": "ole.lund@eksempel.dk",
+      "adresse": "Skovbrynet 1, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4298,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF56295777DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122682",
+    "bestilt_dage_siden": 19,
+    "kunde": {
+      "navn": "Michael Sørensen",
+      "email": "michael.soerensen@eksempel.dk",
+      "adresse": "Lærkevej 75, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 1477,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 18,
+    "trackingnr": "FF65718450DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122700",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Jørgen Madsen",
+      "email": "joergen.madsen@eksempel.dk",
+      "adresse": "Egevænget 14, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 7997,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF15292615DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122708",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Torben Andersen",
+      "email": "torben.andersen@eksempel.dk",
+      "adresse": "Strandvejen 48, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Pakket",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122735",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Karina Johansen",
+      "email": "karina.johansen@eksempel.dk",
+      "adresse": "Birkevej 10, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF93318064DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122763",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Lars Rasmussen",
+      "email": "lars.rasmussen@eksempel.dk",
+      "adresse": "Lærkevej 73, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 477,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF49444576DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122782",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Jørgen Johansen",
+      "email": "joergen.johansen@eksempel.dk",
+      "adresse": "Egevænget 44, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 26,
+    "trackingnr": "FF47183345DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122808",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Peter Hansen",
+      "email": "peter.hansen@eksempel.dk",
+      "adresse": "Kløvermarken 50, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3998,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF12488360DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122848",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Ole Jørgensen",
+      "email": "ole.joergensen@eksempel.dk",
+      "adresse": "Strandvejen 66, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 7397,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF17298172DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122857",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Peter Kristensen",
+      "email": "peter.kristensen@eksempel.dk",
+      "adresse": "Engvej 42, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 4547,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF14583047DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122878",
+    "bestilt_dage_siden": 30,
+    "kunde": {
+      "navn": "Kim Rasmussen",
+      "email": "kim.rasmussen@eksempel.dk",
+      "adresse": "Skovbrynet 78, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 1648,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 29,
+    "trackingnr": "FF35323829DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122895",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Birgit Olsen",
+      "email": "birgit.olsen@eksempel.dk",
+      "adresse": "Solsikkevej 56, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 4298,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF58703765DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122920",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Torben Jørgensen",
+      "email": "torben.joergensen@eksempel.dk",
+      "adresse": "Bøgealle 3, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 26,
+    "trackingnr": "FF38082162DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122939",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Jens Andersen",
+      "email": "jens.andersen@eksempel.dk",
+      "adresse": "Strandvejen 4, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 4498,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF68934786DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-122965",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Henrik Petersen",
+      "email": "henrik.petersen@eksempel.dk",
+      "adresse": "Bøgealle 18, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 987,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF69822458DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-122986",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Michael Petersen",
+      "email": "michael.petersen@eksempel.dk",
+      "adresse": "Engvej 22, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF64536379DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123006",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Kasper Poulsen",
+      "email": "kasper.poulsen@eksempel.dk",
+      "adresse": "Lærkevej 4, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 799,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF18677742DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123009",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Søren Nielsen",
+      "email": "soeren.nielsen@eksempel.dk",
+      "adresse": "Engvej 16, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF41884569DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123025",
+    "bestilt_dage_siden": 29,
+    "kunde": {
+      "navn": "Camilla Pedersen",
+      "email": "camilla.pedersen@eksempel.dk",
+      "adresse": "Engvej 51, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 578,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 28,
+    "trackingnr": "FF71839787DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123039",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Jørgen Rasmussen",
+      "email": "joergen.rasmussen@eksempel.dk",
+      "adresse": "Egevænget 69, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 1098,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF27631747DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123076",
+    "bestilt_dage_siden": 23,
+    "kunde": {
+      "navn": "Susanne Pedersen",
+      "email": "susanne.pedersen@eksempel.dk",
+      "adresse": "Engvej 4, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7837,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 22,
+    "trackingnr": "FF20950829DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123091",
+    "bestilt_dage_siden": 11,
+    "kunde": {
+      "navn": "Kasper Sørensen",
+      "email": "kasper.soerensen@eksempel.dk",
+      "adresse": "Havevej 59, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 1698,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 10,
+    "trackingnr": "FF72962925DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123104",
+    "bestilt_dage_siden": 4,
+    "kunde": {
+      "navn": "Pernille Jensen",
+      "email": "pernille.jensen@eksempel.dk",
+      "adresse": "Skovbrynet 72, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 477,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 3,
+    "trackingnr": "FF23485599DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123120",
+    "bestilt_dage_siden": 20,
+    "kunde": {
+      "navn": "Jørgen Møller",
+      "email": "joergen.moeller@eksempel.dk",
+      "adresse": "Solsikkevej 54, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 3999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 19,
+    "trackingnr": "FF82774403DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123145",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Ida Petersen",
+      "email": "ida.petersen@eksempel.dk",
+      "adresse": "Rosenvænget 33, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 2498,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123161",
+    "bestilt_dage_siden": 7,
+    "kunde": {
+      "navn": "Kasper Nielsen",
+      "email": "kasper.nielsen@eksempel.dk",
+      "adresse": "Strandvejen 11, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 10798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 6,
+    "trackingnr": "FF83451631DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123173",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Søren Hansen",
+      "email": "soeren.hansen@eksempel.dk",
+      "adresse": "Kløvermarken 37, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 799,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF47843952DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123188",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Niels Petersen",
+      "email": "niels.petersen@eksempel.dk",
+      "adresse": "Strandvejen 11, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 899,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF45476873DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123212",
+    "bestilt_dage_siden": 20,
+    "kunde": {
+      "navn": "Niels Mortensen",
+      "email": "niels.mortensen@eksempel.dk",
+      "adresse": "Bøgealle 51, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 11297,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 19,
+    "trackingnr": "FF19579885DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123217",
+    "bestilt_dage_siden": 4,
+    "kunde": {
+      "navn": "Niels Andersen",
+      "email": "niels.andersen@eksempel.dk",
+      "adresse": "Rosenvænget 20, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 3999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 3,
+    "trackingnr": "FF25178143DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123231",
+    "bestilt_dage_siden": 0,
+    "kunde": {
+      "navn": "Henrik Lund",
+      "email": "henrik.lund@eksempel.dk",
+      "adresse": "Egevænget 71, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7598,
+    "fragtfirma": "FynFragt",
+    "status": "Modtaget",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123264",
+    "bestilt_dage_siden": 13,
+    "kunde": {
+      "navn": "Rikke Mortensen",
+      "email": "rikke.mortensen@eksempel.dk",
+      "adresse": "Rosenvænget 12, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 987,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 12,
+    "trackingnr": "FF37977312DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123280",
+    "bestilt_dage_siden": 30,
+    "kunde": {
+      "navn": "Kim Thomsen",
+      "email": "kim.thomsen@eksempel.dk",
+      "adresse": "Egevænget 35, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 1299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 29,
+    "trackingnr": "FF15538520DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123292",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Bente Kristensen",
+      "email": "bente.kristensen@eksempel.dk",
+      "adresse": "Kirkevej 74, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 599,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123300",
+    "bestilt_dage_siden": 30,
+    "kunde": {
+      "navn": "Peter Olsen",
+      "email": "peter.olsen@eksempel.dk",
+      "adresse": "Lærkevej 57, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 11697,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 29,
+    "trackingnr": "FF36701712DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123312",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Hanne Madsen",
+      "email": "hanne.madsen@eksempel.dk",
+      "adresse": "Kløvermarken 2, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 817,
+    "fragtfirma": "FynFragt",
+    "status": "Pakket",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123341",
+    "bestilt_dage_siden": 24,
+    "kunde": {
+      "navn": "Pernille Kristensen",
+      "email": "pernille.kristensen@eksempel.dk",
+      "adresse": "Bøgealle 51, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 7447,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 23,
+    "trackingnr": "FF79245924DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123368",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Anne Olsen",
+      "email": "anne.olsen@eksempel.dk",
+      "adresse": "Strandvejen 64, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 2198,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF93813796DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123371",
+    "bestilt_dage_siden": 20,
+    "kunde": {
+      "navn": "Henrik Christensen",
+      "email": "henrik.christensen@eksempel.dk",
+      "adresse": "Strandvejen 39, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 6497,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 19,
+    "trackingnr": "FF85654398DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123395",
+    "bestilt_dage_siden": 16,
+    "kunde": {
+      "navn": "Pernille Larsen",
+      "email": "pernille.larsen@eksempel.dk",
+      "adresse": "Egevænget 53, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3798,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 15,
+    "trackingnr": "FF17464866DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123413",
+    "bestilt_dage_siden": 12,
+    "kunde": {
+      "navn": "Erik Larsen",
+      "email": "erik.larsen@eksempel.dk",
+      "adresse": "Rosenvænget 62, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 178,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 11,
+    "trackingnr": "FF35329676DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123442",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Karina Larsen",
+      "email": "karina.larsen@eksempel.dk",
+      "adresse": "Egevænget 78, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1248,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF24245265DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123477",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Torben Kristensen",
+      "email": "torben.kristensen@eksempel.dk",
+      "adresse": "Havevej 58, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 948,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123506",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Niels Møller",
+      "email": "niels.moeller@eksempel.dk",
+      "adresse": "Kløvermarken 65, 5500 Middelfart"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF29976491DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123509",
+    "bestilt_dage_siden": 5,
+    "kunde": {
+      "navn": "Erik Madsen",
+      "email": "erik.madsen@eksempel.dk",
+      "adresse": "Skovbrynet 25, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 2198,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 4,
+    "trackingnr": "FF28173854DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123531",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Kasper Larsen",
+      "email": "kasper.larsen@eksempel.dk",
+      "adresse": "Lærkevej 21, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF47448980DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123568",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Peter Olsen",
+      "email": "peter.olsen@eksempel.dk",
+      "adresse": "Solsikkevej 80, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 7388,
+    "fragtfirma": "FynFragt",
+    "status": "Pakket",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123580",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Hanne Christensen",
+      "email": "hanne.christensen@eksempel.dk",
+      "adresse": "Havevej 69, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 5198,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF72285002DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123585",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Camilla Pedersen",
+      "email": "camilla.pedersen@eksempel.dk",
+      "adresse": "Kløvermarken 40, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 799,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF55445107DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123624",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Maja Hansen",
+      "email": "maja.hansen@eksempel.dk",
+      "adresse": "Solsikkevej 1, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 8797,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF29451907DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123653",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Jens Johansen",
+      "email": "jens.johansen@eksempel.dk",
+      "adresse": "Skovbrynet 47, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      },
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 4197,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF41936762DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123660",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Louise Thomsen",
+      "email": "louise.thomsen@eksempel.dk",
+      "adresse": "Kirkevej 14, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 437,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 26,
+    "trackingnr": "FF44640871DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123686",
+    "bestilt_dage_siden": 6,
+    "kunde": {
+      "navn": "Birgit Jensen",
+      "email": "birgit.jensen@eksempel.dk",
+      "adresse": "Birkevej 67, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 9197,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 5,
+    "trackingnr": "FF25705256DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123712",
+    "bestilt_dage_siden": 5,
+    "kunde": {
+      "navn": "Hanne Møller",
+      "email": "hanne.moeller@eksempel.dk",
+      "adresse": "Solsikkevej 1, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 1277,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 4,
+    "trackingnr": "FF72318510DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123732",
+    "bestilt_dage_siden": 0,
+    "kunde": {
+      "navn": "Tina Olsen",
+      "email": "tina.olsen@eksempel.dk",
+      "adresse": "Egevænget 79, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 3128,
+    "fragtfirma": "FynFragt",
+    "status": "Modtaget",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123760",
+    "bestilt_dage_siden": 19,
+    "kunde": {
+      "navn": "Jens Nielsen",
+      "email": "jens.nielsen@eksempel.dk",
+      "adresse": "Rosenvænget 7, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      }
+    ],
+    "beloeb": 6097,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 18,
+    "trackingnr": "FF43454801DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123764",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Karina Lund",
+      "email": "karina.lund@eksempel.dk",
+      "adresse": "Rosenvænget 31, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7388,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF43859680DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123782",
+    "bestilt_dage_siden": 11,
+    "kunde": {
+      "navn": "Hanne Møller",
+      "email": "hanne.moeller@eksempel.dk",
+      "adresse": "Skovbrynet 16, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 7388,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 10,
+    "trackingnr": "FF18723104DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123815",
+    "bestilt_dage_siden": 1,
+    "kunde": {
+      "navn": "Bente Petersen",
+      "email": "bente.petersen@eksempel.dk",
+      "adresse": "Engvej 28, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 899,
+    "fragtfirma": "FynFragt",
+    "status": "Pakket",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123835",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Torben Mortensen",
+      "email": "torben.mortensen@eksempel.dk",
+      "adresse": "Bøgealle 70, 8000 Aarhus C"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      }
+    ],
+    "beloeb": 7299,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF20683796DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-123860",
+    "bestilt_dage_siden": 11,
+    "kunde": {
+      "navn": "Lars Pedersen",
+      "email": "lars.pedersen@eksempel.dk",
+      "adresse": "Egevænget 24, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 498,
+    "fragtfirma": "FynFragt",
+    "status": "Annulleret",
+    "afsendt_dage_siden": null,
+    "trackingnr": null,
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123881",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Frederik Johansen",
+      "email": "frederik.johansen@eksempel.dk",
+      "adresse": "Solsikkevej 40, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 398,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF15859231DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123915",
+    "bestilt_dage_siden": 3,
+    "kunde": {
+      "navn": "Kim Nielsen",
+      "email": "kim.nielsen@eksempel.dk",
+      "adresse": "Kløvermarken 48, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3588,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 2,
+    "trackingnr": "FF37358628DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123944",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Ole Rasmussen",
+      "email": "ole.rasmussen@eksempel.dk",
+      "adresse": "Egevænget 1, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Trillebør 100 l",
+        "antal": 1,
+        "pris": 599
+      }
+    ],
+    "beloeb": 599,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF52053204DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123951",
+    "bestilt_dage_siden": 28,
+    "kunde": {
+      "navn": "Lone Larsen",
+      "email": "lone.larsen@eksempel.dk",
+      "adresse": "Lærkevej 62, 6960 Hvide Sande"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 27,
+    "trackingnr": "FF64889723DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-123982",
+    "bestilt_dage_siden": 23,
+    "kunde": {
+      "navn": "Maja Andersen",
+      "email": "maja.andersen@eksempel.dk",
+      "adresse": "Bøgealle 2, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 22,
+    "trackingnr": "FF23315957DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124007",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Anne Nielsen",
+      "email": "anne.nielsen@eksempel.dk",
+      "adresse": "Egevænget 48, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 267,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF29982382DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124026",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Mette Kristensen",
+      "email": "mette.kristensen@eksempel.dk",
+      "adresse": "Rosenvænget 24, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 1698,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF66923121DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124032",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Rikke Larsen",
+      "email": "rikke.larsen@eksempel.dk",
+      "adresse": "Engvej 74, 2300 København S"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 2999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF28738909DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124048",
+    "bestilt_dage_siden": 13,
+    "kunde": {
+      "navn": "Kasper Kristensen",
+      "email": "kasper.kristensen@eksempel.dk",
+      "adresse": "Kirkevej 45, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 1777,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 12,
+    "trackingnr": "FF32151956DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124084",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Peter Hansen",
+      "email": "peter.hansen@eksempel.dk",
+      "adresse": "Skovbrynet 9, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 948,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF59845810DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124100",
+    "bestilt_dage_siden": 27,
+    "kunde": {
+      "navn": "Lone Lund",
+      "email": "lone.lund@eksempel.dk",
+      "adresse": "Havevej 11, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 348,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 26,
+    "trackingnr": "FF68377477DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124138",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Peter Møller",
+      "email": "peter.moeller@eksempel.dk",
+      "adresse": "Engvej 50, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 178,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF18735654DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124170",
+    "bestilt_dage_siden": 13,
+    "kunde": {
+      "navn": "Jens Christensen",
+      "email": "jens.christensen@eksempel.dk",
+      "adresse": "Strandvejen 48, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      }
+    ],
+    "beloeb": 178,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 12,
+    "trackingnr": "FF35545262DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124205",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Frederik Nielsen",
+      "email": "frederik.nielsen@eksempel.dk",
+      "adresse": "Lærkevej 52, 3400 Hillerød"
+    },
+    "varer": [
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      }
+    ],
+    "beloeb": 1998,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 17,
+    "trackingnr": "FF36261315DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124224",
+    "bestilt_dage_siden": 25,
+    "kunde": {
+      "navn": "Torben Lund",
+      "email": "torben.lund@eksempel.dk",
+      "adresse": "Egevænget 31, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 7388,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 24,
+    "trackingnr": "FF42697447DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124238",
+    "bestilt_dage_siden": 17,
+    "kunde": {
+      "navn": "Frederik Johansen",
+      "email": "frederik.johansen@eksempel.dk",
+      "adresse": "Egevænget 6, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 588,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 16,
+    "trackingnr": "FF22139797DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124241",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Kim Rasmussen",
+      "email": "kim.rasmussen@eksempel.dk",
+      "adresse": "Rosenvænget 63, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      }
+    ],
+    "beloeb": 899,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF47772734DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124266",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Susanne Pedersen",
+      "email": "susanne.pedersen@eksempel.dk",
+      "adresse": "Birkevej 17, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 7748,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF65612326DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124272",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Erik Jørgensen",
+      "email": "erik.joergensen@eksempel.dk",
+      "adresse": "Lærkevej 37, 6000 Kolding"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 138,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF56863126DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124295",
+    "bestilt_dage_siden": 26,
+    "kunde": {
+      "navn": "Kim Mortensen",
+      "email": "kim.mortensen@eksempel.dk",
+      "adresse": "Rosenvænget 58, 7100 Vejle"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Parasol 3 m med fod",
+        "antal": 1,
+        "pris": 1299
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      }
+    ],
+    "beloeb": 5387,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 25,
+    "trackingnr": "FF87803952DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124314",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Mette Petersen",
+      "email": "mette.petersen@eksempel.dk",
+      "adresse": "Kløvermarken 6, 4000 Roskilde"
+    },
+    "varer": [
+      {
+        "vare": "Havebord Oslo, 6 pers.",
+        "antal": 1,
+        "pris": 2999
+      }
+    ],
+    "beloeb": 2999,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 17,
+    "trackingnr": "FF35837861DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124352",
+    "bestilt_dage_siden": 15,
+    "kunde": {
+      "navn": "Henrik Hansen",
+      "email": "henrik.hansen@eksempel.dk",
+      "adresse": "Bøgealle 75, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      }
+    ],
+    "beloeb": 588,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 14,
+    "trackingnr": "FF21919533DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124384",
+    "bestilt_dage_siden": 5,
+    "kunde": {
+      "navn": "Frederik Madsen",
+      "email": "frederik.madsen@eksempel.dk",
+      "adresse": "Havevej 4, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Drivhus Classic 6,2 m²",
+        "antal": 1,
+        "pris": 7299
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 11597,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 4,
+    "trackingnr": "FF73262563DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124413",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Ida Olsen",
+      "email": "ida.olsen@eksempel.dk",
+      "adresse": "Solsikkevej 14, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 398,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF15763318DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124428",
+    "bestilt_dage_siden": 2,
+    "kunde": {
+      "navn": "Maja Nielsen",
+      "email": "maja.nielsen@eksempel.dk",
+      "adresse": "Lærkevej 15, 4700 Næstved"
+    },
+    "varer": [
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      },
+      {
+        "vare": "Loungesæt Lisbon, 4 dele",
+        "antal": 1,
+        "pris": 3999
+      },
+      {
+        "vare": "Beskæresaks Pro",
+        "antal": 1,
+        "pris": 299
+      }
+    ],
+    "beloeb": 4747,
+    "fragtfirma": "FynFragt",
+    "status": "Afsendt",
+    "afsendt_dage_siden": 1,
+    "trackingnr": "FF92756160DK",
+    "noter": "Stort gods leveres af FynFragt med to mand"
+  },
+  {
+    "ordrenr": "HG-2026-124463",
+    "bestilt_dage_siden": 13,
+    "kunde": {
+      "navn": "Henrik Thomsen",
+      "email": "henrik.thomsen@eksempel.dk",
+      "adresse": "Strandvejen 41, 8600 Silkeborg"
+    },
+    "varer": [
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 398,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 12,
+    "trackingnr": "FF87111588DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124495",
+    "bestilt_dage_siden": 10,
+    "kunde": {
+      "navn": "Lone Poulsen",
+      "email": "lone.poulsen@eksempel.dk",
+      "adresse": "Lærkevej 76, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Vandingskande 10 l",
+        "antal": 1,
+        "pris": 89
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      },
+      {
+        "vare": "Hækkeklipper 18V",
+        "antal": 1,
+        "pris": 1199
+      }
+    ],
+    "beloeb": 1637,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 9,
+    "trackingnr": "FF74513918DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124499",
+    "bestilt_dage_siden": 14,
+    "kunde": {
+      "navn": "Tina Sørensen",
+      "email": "tina.soerensen@eksempel.dk",
+      "adresse": "Birkevej 65, 5700 Svendborg"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      }
+    ],
+    "beloeb": 3499,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 13,
+    "trackingnr": "FF15124156DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124537",
+    "bestilt_dage_siden": 11,
+    "kunde": {
+      "navn": "Henrik Sørensen",
+      "email": "henrik.soerensen@eksempel.dk",
+      "adresse": "Bøgealle 59, 9000 Aalborg"
+    },
+    "varer": [
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Haveslange 25 m med spreder",
+        "antal": 1,
+        "pris": 349
+      }
+    ],
+    "beloeb": 1148,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 10,
+    "trackingnr": "FF54374401DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124559",
+    "bestilt_dage_siden": 21,
+    "kunde": {
+      "navn": "Niels Johansen",
+      "email": "niels.johansen@eksempel.dk",
+      "adresse": "Kløvermarken 3, 5000 Odense C"
+    },
+    "varer": [
+      {
+        "vare": "Plantekasse i lærk",
+        "antal": 1,
+        "pris": 899
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1847,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 20,
+    "trackingnr": "FF50901297DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124579",
+    "bestilt_dage_siden": 18,
+    "kunde": {
+      "navn": "Anne Sørensen",
+      "email": "anne.soerensen@eksempel.dk",
+      "adresse": "Bøgealle 64, 6700 Esbjerg"
+    },
+    "varer": [
+      {
+        "vare": "Havehandsker, 3 par",
+        "antal": 1,
+        "pris": 129
+      },
+      {
+        "vare": "Kompostbeholder 400 l",
+        "antal": 1,
+        "pris": 799
+      },
+      {
+        "vare": "Græsfrø 5 kg",
+        "antal": 1,
+        "pris": 449
+      }
+    ],
+    "beloeb": 1377,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 17,
+    "trackingnr": "FF58967427DK",
+    "noter": ""
+  },
+  {
+    "ordrenr": "HG-2026-124587",
+    "bestilt_dage_siden": 30,
+    "kunde": {
+      "navn": "Jørgen Sørensen",
+      "email": "joergen.soerensen@eksempel.dk",
+      "adresse": "Egevænget 21, 5200 Odense V"
+    },
+    "varer": [
+      {
+        "vare": "Plæneklipper, batteri 40V",
+        "antal": 1,
+        "pris": 3499
+      },
+      {
+        "vare": "Havehynder, 4 stk.",
+        "antal": 1,
+        "pris": 499
+      }
+    ],
+    "beloeb": 3998,
+    "fragtfirma": "FynFragt",
+    "status": "Leveret",
+    "afsendt_dage_siden": 29,
+    "trackingnr": "FF18977600DK",
+    "noter": ""
+  }
+]

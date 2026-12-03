@@ -1,0 +1,14 @@
+Demo til del 3 i kurset Lær RAG og MCP: Havegrejs kundeservice-agent
+
+opencode.json         Kobler OpenCode til to MCP-servere og styrer, hvad agenten må
+havegrej-server.mjs   Havegrejs ordresystem som MCP-server. Starter også FynFragts hjemmeside
+                      på http://localhost:8765
+data/ordrer.json      200 opdigtede ordrer
+data/fragt.json       FynFragts opdigtede forsendelser
+lav-data.mjs          Laver data igen: node lav-data.mjs
+udbakke/              Her lander mails, som agenten "sender". Mappen oprettes ved første mail
+
+Kræver Node.js 18 eller nyere og Google Chrome. Første gang henter npx Playwright MCP fra nettet.
+Alt er opdigtet. Der sendes ingen rigtige mails.
+
+Vejledning: https://hellstern.github.io/laer-rag-og-mcp/mcp/demo/

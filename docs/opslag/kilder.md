@@ -12,6 +12,8 @@
 - Anthropic: [Donating the Model Context Protocol and establishing the Agentic AI Foundation](https://www.anthropic.com/news/donating-the-model-context-protocol-and-establishing-of-the-agentic-ai-foundation), december 2025
 - OpenCode: [MCP-servere](https://opencode.ai/docs/mcp-servers/). Opsætning i `opencode.json`, `/mcps` og rettigheder for MCP-værktøjer
 - OpenCode: [Rettigheder](https://opencode.ai/docs/permissions/)
+- Microsoft: [Playwright MCP](https://github.com/microsoft/playwright-mcp). Browserserveren i demoen
+- Model Context Protocol: [modelcontextprotocol.io](https://modelcontextprotocol.io/) og [listen over MCP-servere](https://github.com/modelcontextprotocol/servers)
 - Microsoft: [Microsoft Learn MCP Server](https://learn.microsoft.com/training/support/mcp). Serveren i øvelserne
 - Claude: [Brug connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
 

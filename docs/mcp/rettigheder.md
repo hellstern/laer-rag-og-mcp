@@ -47,4 +47,4 @@ Se [Tekst i filer er ikke ordrer](https://hellstern.github.io/laer-opencode/arbe
     3. Hvilke skal kræve, at et menneske godkender?
     4. Hvem står bag serveren, og kan man stole på den?
 
-Næste side: [MCP i Claude](claude.md).
+Næste side: [Demo: Havegrejs kundeservice-agent](demo.md).
