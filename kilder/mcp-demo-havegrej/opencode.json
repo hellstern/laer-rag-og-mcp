@@ -17,7 +17,7 @@
           "--viewport-size", "1280x800"
         ],
         "codemode": false,
-        "timeout": { "catalog": 120000 }
+        "timeout": { "startup": 120000, "catalog": 120000 }
       }
     }
   },

@@ -145,7 +145,7 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
           "--viewport-size", "1280x800"
         ],
         "codemode": false,
-        "timeout": { "catalog": 120000 }
+        "timeout": { "startup": 120000, "catalog": 120000 }
       }
     }
   },
@@ -166,7 +166,7 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
 | `"@playwright/mcp@0.0.86"` | Playwright MCP i en fast udgave, så demoen ikke ændrer sig, når der kommer en ny |
 | `"--isolated"` | Browseren bruger en tom profil. Den ser ikke dine logins, cookies eller din historik |
 | `"--allowed-origins"` | Browseren må kun hente fra FynFragts side. Prøver den en anden side, bliver den blokeret |
-| `"timeout"` | Giver Playwright to minutter til at starte første gang |
+| `"timeout"` | Giver Playwright to minutter til at blive hentet og starte første gang |
 | `havegrej_send_kundemail` med `ask` | Agenten skal spørge, før den sender en mail |
 
 !!! warning "En browser med dine logins er noget andet"
