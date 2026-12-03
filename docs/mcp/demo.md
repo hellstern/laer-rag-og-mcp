@@ -123,6 +123,11 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
 !!! tip "Vælg en model, der er god til værktøjer"
     Demoen kræver mange værktøjskald i træk. Nogle gratis modeller mister tråden undervejs. Prøv en anden model, hvis agenten stopper eller gætter i stedet for at slå op.
 
+??? info "Hvor finder jeg ud af, om en model er god til værktøjer?"
+    1. **OpenCode Zen.** OpenCode tester selv modellerne til agenter. Se listen på [opencode.ai/docs/zen](https://opencode.ai/docs/zen/), eller skriv `/models` i OpenCode. De gratis modeller skifter ofte, så tjek listen, før du vælger.
+    2. **Berkeley Function Calling Leaderboard.** [BFCL](https://gorilla.cs.berkeley.edu/leaderboard.html) måler, hvor præcist modeller kalder værktøjer. Brug den til at se de store forskelle, ikke til at vælge mellem to modeller, der ligger tæt. Epoch AI har i 2026 påpeget fejl i benchmarken.
+    3. **Din egen test.** Kør den samme opgave tre gange med hver model, du overvejer, og tæl, hvor ofte den kommer hele vejen igennem. Det er samme idé som [evals](../rag/evals.md). Et leaderboard fortæller ikke, hvordan modellen klarer netop din kundes opgave.
+
 ### Filen opencode.json
 
 ```json
