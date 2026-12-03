@@ -31,6 +31,10 @@
 
 Se [Hvis noget går galt](../mcp/demo.md#hvis-noget-gar-galt) på siden med demoen.
 
+## Samleopgaven
+
+Se [Hvis noget går galt](../samleopgave/index.md#hvis-noget-gar-galt) i samleopgaven.
+
 ## Når intet virker
 
 Pak zip-filen ud igen i en ny mappe, og start forfra. Se også [Fejlfinding](https://hellstern.github.io/laer-opencode/opslag/fejlfinding/) i Lær OpenCode.

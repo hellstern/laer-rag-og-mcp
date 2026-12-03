@@ -76,7 +76,9 @@ nav:
       - MCP i Claude: mcp/claude.md
       - MCP hos kunden: mcp/hos-kunden.md
       - Ekstra opgaver: mcp/ekstra-opgaver.md
-  - 4. Opslag:
+  - 4. Samleopgave:
+      - "Fjordvasks dagsplan": samleopgave/index.md
+  - 5. Opslag:
       - opslag/index.md
       - Ordliste: opslag/ordliste.md
       - Fejlfinding: opslag/fejlfinding.md

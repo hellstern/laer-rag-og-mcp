@@ -22,6 +22,7 @@ En sprogmodel ved kun det, den har lært. Den kender ikke kundens personalehånd
 - Se, hvornår fejlen ligger i dokumenterne og ikke i AI'en
 - Koble en MCP-server på OpenCode og styre, hvad agenten må med den
 - Stille de rigtige spørgsmål til kundens IT, før der bliver lovet en kobling
+- Bygge en agent, der bruger dokumenter, en API, en MCP-server og en skill på én gang
 
 ## Kursets opbygning
 
@@ -46,7 +47,13 @@ Kobl AI'en til et system. Prøv det i OpenCode, styr rettighederne, og forbered 
 </div>
 
 <div class="kort" markdown>
-[4. Opslag](opslag/index.md)
+[4. Samleopgave](samleopgave/index.md)
+
+RAG, API, MCP og en skill i én opgave: en agent, der lægger morgendagens plan for et vaskeri. Ca. 2 timer.
+</div>
+
+<div class="kort" markdown>
+[5. Opslag](opslag/index.md)
 
 Ordliste, fejlfinding og kilder.
 </div>

@@ -1,0 +1,11 @@
+Samleopgave i kurset Lær RAG og MCP: Fjordvasks dagsplan
+
+dokumenter/              Fjordvasks kundeaftaler, vaskeprogrammer og driftsregler. Det er agentens viden (RAG)
+server/                  Fjordvasks produktionssystem som MCP-server. Kræver Node.js 18 eller nyere
+opencode.json            Rettigheder. Her tilføjer du selv API'en og MCP-serveren undervejs
+dagsplaner/              Her lander dagsplanerne, når de gemmes. Mappen oprettes første gang
+
+Du bygger selv skill'en i .opencode/skills/dagsplan/SKILL.md.
+Alle firmaer, personer og ordrer er opdigtede. Elpriserne er rigtige og hentes fra Energi Data Service.
+
+Vejledning: https://hellstern.github.io/laer-rag-og-mcp/samleopgave/

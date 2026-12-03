@@ -2,7 +2,7 @@
 
 | Begreb | Forklaring |
 | --- | --- |
-| **API** | En måde, programmer taler sammen på. Mange MCP-servere er bygget oven på et API |
+| **API** | En måde, programmer taler sammen på. Et program spørger på en adresse og får data tilbage i et fast format. Mange MCP-servere er bygget oven på et API |
 | **Connector** | Claudes navn for en kobling via MCP |
 | **Elicitation** | Når en MCP-server stopper og beder brugeren om at bekræfte noget eller udfylde en lille formular. Må aldrig bruges til adgangskoder |
 | **Eval** | En test med et spørgsmål og et forventet svar, skrevet før testen køres |
@@ -22,4 +22,5 @@
 | **RAG** | Retrieval-augmented generation. Svar ud fra egne dokumenter, med opslag |
 | **Ressource** | Data fra en MCP-server, der kun kan læses, f.eks. et dokument. Programmet eller brugeren vælger, hvad der kommer med |
 | **Rettighed** | En regel i programmet, der bestemmer, hvad agenten må. I OpenCode `allow`, `ask` eller `deny` |
+| **Skill** | En mappe med en SKILL.md, der beskriver, hvordan en bestemt opgave løses. Agenten henter den, når opgaven passer til dens description |
 | **Værktøj** | Noget, AI'en kan bede programmet om at gøre, f.eks. søge, læse eller oprette. Modellen vælger selv, hvornår det bruges |

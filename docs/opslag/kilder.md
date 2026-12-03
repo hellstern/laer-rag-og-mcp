@@ -32,3 +32,9 @@
 - [Lær OpenCode](https://hellstern.github.io/laer-opencode/). Agenter, rettigheder og agentfiler
 - [Lær skills](https://hellstern.github.io/laer-skills/). Byg dine egne skills
 - [Ordliste](https://hellstern.github.io/laer-ordliste/). Alle begreber fra AI-forløbet
+
+## Samleopgaven
+
+- Energinet: [Energi Data Service](https://www.energidataservice.dk/). Gratis API med elpriser, datasættet DayAheadPrices
+- OpenCode: [Permissions](https://opencode.ai/docs/permissions/). Den sidste regel, der passer, gælder
+- Lær skills: [Samme skill i OpenCode](https://hellstern.github.io/laer-skills/byg/opencode/)
