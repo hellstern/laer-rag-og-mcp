@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker>
+  <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D9822B"/></marker>
+</defs>
+<rect x="2" y="2" width="896" height="576" rx="14" fill="#F4F7FC"/>
+
+<!-- Overskrifter -->
+<text x="85" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">DIG</text>
+<text x="305" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">AI-PROGRAMMET (HOST)</text>
+<text x="600" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">MCP-SERVERE</text>
+<text x="805" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#2484FC" letter-spacing="1.5">SYSTEMER</text>
+
+<!-- Medarbejder -->
+<rect x="30" y="215" width="110" height="96" rx="10" fill="#fff" stroke="#d5dff0"/>
+<circle cx="85" cy="243" r="11" fill="#2484FC"/>
+<path d="M66,276 a19,15 0 0 1 38,0 z" fill="#2484FC"/>
+<text x="85" y="295" text-anchor="middle" font-size="13" font-weight="700" fill="#0C2460">Medarbejder</text>
+<line x1="142" y1="263" x2="166" y2="263" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<!-- Host: OpenCode -->
+<rect x="170" y="60" width="270" height="400" rx="12" fill="#fff" stroke="#b9c8e4" stroke-width="1.5"/>
+<text x="190" y="90" font-size="19" font-weight="700" fill="#0C2460">OpenCode</text>
+<text x="190" y="108" font-size="12" fill="#5a6378">Opgaven: "Find forsinkede pakker"</text>
+
+<rect x="188" y="122" width="234" height="58" rx="10" fill="#0C2460"/>
+<text x="305" y="148" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Modellen</text>
+<text x="305" y="167" text-anchor="middle" font-size="12" fill="#c8d4ee">vælger selv værktøjerne</text>
+<line x1="305" y1="182" x2="305" y2="198" stroke="#2484FC" stroke-width="2" marker-end="url(#p)"/>
+
+<rect x="188" y="200" width="234" height="132" rx="10" fill="#FFF7EC" stroke="#E8B26A"/>
+<text x="202" y="222" font-size="13" font-weight="700" fill="#8A4B0F">opencode.json: rettigheder</text>
+<circle cx="208" cy="245" r="5" fill="#2E9E5B"/><text x="220" y="249" font-size="12" fill="#1d2a3f">Slå op i ordresystemet: må gerne</text>
+<circle cx="208" cy="270" r="5" fill="#2E9E5B"/><text x="220" y="274" font-size="12" fill="#1d2a3f">Browser: kun FynFragts side</text>
+<circle cx="208" cy="295" r="5" fill="#D9822B"/><text x="220" y="299" font-size="12" font-weight="700" fill="#8A4B0F">Send mail: spørg mig først</text>
+<circle cx="208" cy="320" r="5" fill="#C0392B"/><text x="220" y="324" font-size="12" fill="#1d2a3f">Websøgning og terminal: nej</text>
+
+<rect x="188" y="350" width="234" height="40" rx="8" fill="#EAF2FF" stroke="#bcd3f7"/>
+<text x="305" y="375" text-anchor="middle" font-size="13" fill="#0C2460"><tspan font-weight="700">Klient</tspan> til havegrej</text>
+<rect x="188" y="402" width="234" height="40" rx="8" fill="#EAF2FF" stroke="#bcd3f7"/>
+<text x="305" y="427" text-anchor="middle" font-size="13" fill="#0C2460"><tspan font-weight="700">Klient</tspan> til browser</text>
+
+<!-- Forbindelser host til servere -->
+<line x1="424" y1="370" x2="496" y2="190" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<line x1="424" y1="422" x2="496" y2="390" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<!-- Server 1: ordresystem -->
+<rect x="500" y="60" width="200" height="236" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="500" y="60" width="6" height="236" rx="3" fill="#2484FC"/>
+<text x="518" y="88" font-size="15" font-weight="700" fill="#0C2460">Havegrejs ordresystem</text>
+<text x="518" y="106" font-size="11.5" fill="#5a6378">havegrej · lokal · bygget til demoen</text>
+<text x="518" y="132" font-size="11" font-weight="700" fill="#5a6378" letter-spacing="1">VÆRKTØJER</text>
+<rect x="514" y="142" width="174" height="34" rx="6" fill="#F4F7FC"/>
+<text x="524" y="164" font-size="12" font-family="Consolas, Menlo, monospace" fill="#0C2460">find_ordrer</text>
+<rect x="636" y="150" width="44" height="18" rx="9" fill="#E3F4EA"/><text x="658" y="163" text-anchor="middle" font-size="10" font-weight="700" fill="#2E7D4F">LÆSE</text>
+<rect x="514" y="182" width="174" height="34" rx="6" fill="#F4F7FC"/>
+<text x="524" y="204" font-size="12" font-family="Consolas, Menlo, monospace" fill="#0C2460">hent_ordre</text>
+<rect x="636" y="190" width="44" height="18" rx="9" fill="#E3F4EA"/><text x="658" y="203" text-anchor="middle" font-size="10" font-weight="700" fill="#2E7D4F">LÆSE</text>
+<rect x="514" y="222" width="174" height="34" rx="6" fill="#FFF7EC" stroke="#E8B26A"/>
+<text x="524" y="244" font-size="12" font-family="Consolas, Menlo, monospace" fill="#0C2460">send_kundemail</text>
+<rect x="636" y="230" width="48" height="18" rx="9" fill="#FCE7D3"/><text x="660" y="243" text-anchor="middle" font-size="9.5" font-weight="700" fill="#A85A14">HANDLE</text>
+<text x="518" y="282" font-size="11.5" fill="#5a6378">Kender kun status "Afsendt"</text>
+
+<!-- Server 2: browser -->
+<rect x="500" y="320" width="200" height="146" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="500" y="320" width="6" height="146" rx="3" fill="#2484FC"/>
+<text x="518" y="348" font-size="15" font-weight="700" fill="#0C2460">Browser</text>
+<text x="518" y="366" font-size="11.5" fill="#5a6378">Playwright MCP · findes færdig</text>
+<rect x="514" y="378" width="174" height="34" rx="6" fill="#F4F7FC"/>
+<text x="524" y="400" font-size="12.5" fill="#0C2460">Åbn · skriv · klik · læs</text>
+<text x="518" y="436" font-size="11.5" fill="#5a6378">Ca. 25 værktøjer. Tom profil,</text>
+<text x="518" y="451" font-size="11.5" fill="#5a6378">ingen af dine logins</text>
+
+<!-- Systemer -->
+<rect x="740" y="98" width="130" height="62" rx="10" fill="#fff" stroke="#d5dff0"/>
+<text x="805" y="124" text-anchor="middle" font-size="14" font-weight="700" fill="#0C2460">Ordredata</text>
+<text x="805" y="144" text-anchor="middle" font-size="11.5" fill="#5a6378">200 ordrer</text>
+<line x1="702" y1="160" x2="736" y2="138" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<rect x="740" y="210" width="130" height="62" rx="10" fill="#fff" stroke="#E8B26A" stroke-dasharray="5 4"/>
+<text x="805" y="236" text-anchor="middle" font-size="14" font-weight="700" fill="#0C2460">Udbakke</text>
+<text x="805" y="256" text-anchor="middle" font-size="11.5" fill="#5a6378">mails til kunder</text>
+<line x1="690" y1="239" x2="736" y2="240" stroke="#D9822B" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#o)"/>
+<!-- Stop -->
+<circle cx="713" cy="239" r="11" fill="#C0392B"/>
+<rect x="707" y="237" width="12" height="4" rx="1" fill="#fff"/>
+
+<rect x="740" y="330" width="130" height="110" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="740" y="330" width="130" height="30" rx="10" fill="#1f6b3a"/>
+<rect x="740" y="345" width="130" height="15" fill="#1f6b3a"/>
+<text x="805" y="351" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">Fyn<tspan fill="#ffd43b">Fragt</tspan></text>
+<text x="805" y="383" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0C2460">Spor din pakke</text>
+<text x="805" y="403" text-anchor="middle" font-size="11.5" fill="#5a6378">Ingen API.</text>
+<text x="805" y="419" text-anchor="middle" font-size="11.5" fill="#5a6378">Kun en hjemmeside</text>
+<line x1="702" y1="390" x2="736" y2="388" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<!-- Trin-numre -->
+<circle cx="742" cy="100" r="13" fill="#0C2460"/><text x="742" y="105" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<circle cx="742" cy="332" r="13" fill="#0C2460"/><text x="742" y="337" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">2</text>
+<circle cx="742" cy="212" r="13" fill="#0C2460"/><text x="742" y="217" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">3</text>
+
+<!-- Forklaring -->
+<rect x="30" y="482" width="840" height="78" rx="10" fill="#fff" stroke="#d5dff0"/>
+<circle cx="56" cy="508" r="12" fill="#0C2460"/><text x="56" y="513" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">1</text>
+<text x="76" y="506" font-size="13" font-weight="700" fill="#0C2460">Find forsinkede ordrer</text>
+<text x="76" y="524" font-size="12" fill="#5a6378">Agenten spørger ordresystemet.</text>
+<text x="76" y="540" font-size="12" fill="#5a6378">Syv ordrer står som "Afsendt".</text>
+<circle cx="336" cy="508" r="12" fill="#0C2460"/><text x="336" y="513" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">2</text>
+<text x="356" y="506" font-size="13" font-weight="700" fill="#0C2460">Slå pakkerne op hos FynFragt</text>
+<text x="356" y="524" font-size="12" fill="#5a6378">Browseren skriver trackingnumre ind</text>
+<text x="356" y="540" font-size="12" fill="#5a6378">og læser, hvorfor pakken er forsinket.</text>
+<circle cx="616" cy="508" r="12" fill="#0C2460"/><text x="616" y="513" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">3</text>
+<text x="636" y="506" font-size="13" font-weight="700" fill="#0C2460">Agenten vil sende mails</text>
+<text x="636" y="524" font-size="12" fill="#5a6378">Serveren kan godt. Rettigheden</text>
+<text x="636" y="540" font-size="12" fill="#5a6378">stopper den og spørger dig først.</text>
+</svg>

@@ -16,6 +16,8 @@ Ordresystemet ved kun, at en pakke er **afsendt**. Hvor den er nu, og hvorfor de
 
 ## Opsætningen
 
+![Til venstre medarbejderen, der giver OpenCode en opgave. I OpenCode vælger modellen værktøjer, og rettighederne i opencode.json bestemmer, hvad den må: slå op i ordresystemet må den gerne, browseren må kun åbne FynFragts side, og før en mail sendes, skal den spørge. OpenCode har én klient til hver af de to MCP-servere. Havegrejs ordresystem har værktøjerne find_ordrer og hent_ordre, der læser, og send_kundemail, der handler. Browseren er Playwright MCP. Trin 1: ordresystemet slår op i ordredata. Trin 2: browseren slår pakker op hos FynFragt, som kun har en hjemmeside. Trin 3: send_kundemail til udbakken stoppes af rettigheden.](../billeder/demo-havegrej.svg)
+
 Agenten i OpenCode får to MCP-servere:
 
 | Server | Hvad den er | Værktøjer | Læse eller handle? |
