@@ -14,6 +14,8 @@
 - OpenCode: [Rettigheder](https://opencode.ai/docs/permissions/)
 - Microsoft: [Playwright MCP](https://github.com/microsoft/playwright-mcp). Browserserveren i demoen
 - Model Context Protocol: [modelcontextprotocol.io](https://modelcontextprotocol.io/) og [listen over MCP-servere](https://github.com/modelcontextprotocol/servers)
+- Model Context Protocol: [Architecture overview](https://modelcontextprotocol.io/docs/learn/architecture). Host, klient og server, og lokal eller fjern server
+- Model Context Protocol: [Understanding MCP servers](https://modelcontextprotocol.io/docs/learn/server-concepts) og [Understanding MCP clients](https://modelcontextprotocol.io/docs/learn/client-concepts). Værktøjer, ressourcer, prompts og elicitation
 - Microsoft: [Microsoft Learn MCP Server](https://learn.microsoft.com/training/support/mcp). Serveren i øvelserne
 - Claude: [Brug connectors](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities)
 

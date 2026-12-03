@@ -98,7 +98,7 @@ Brug tabellen på [MCP hos kunden](hos-kunden.md#hvad-driver-prisen) på demoen:
 | Det så du | Pris |
 | --- | --- |
 | Browserserveren fandtes færdig | Billig. Men hjemmesider ændrer sig, og så holder koblingen op med at virke. Spørg, om fragtfirmaet har et API |
-| Ordreserveren blev bygget | ca. 240 linjer kode til en demo. En rigtig server skal have login, log og test, og det er udviklerarbejde |
+| Ordreserveren blev bygget | ca. 260 linjer kode til en demo. En rigtig server skal have login, log og test, og det er udviklerarbejde |
 | Læsning og en mail-funktion | Læseadgang først. Mails kun med godkendelse, indtil loggen viser, at det virker |
 | Kundens navn, mail og adresse sendes til modellen | Personoplysninger. Hvilken model, og hvor ligger data? |
 | To systemer, der er uenige | Hvem retter ordresystemet, når fragtmanden siger "Leveret"? |

@@ -128,20 +128,36 @@ function koer(navn, a = {}) {
 
 const send = (besked) => process.stdout.write(JSON.stringify(besked) + "\n");
 
+const SERVER_INFO = { name: "havegrej-ordresystem", title: "Havegrejs ordresystem (demo)", version: "1.1.0" };
+const INSTRUKTIONER =
+  "Havegrejs ordresystem. Brug find_ordrer og hent_ordre til at slå op. Ordresystemet kender ikke pakkens aktuelle placering. Den står hos FynFragt på http://localhost:" +
+  PORT +
+  ". send_kundemail sender en mail til kunden og må kun bruges, når brugeren har bedt om det.";
+
+// Serveren forstår både den nye protokol (2026-07-28), hvor hver besked bærer version og
+// oplysninger i _meta og programmet spørger med server/discover, og den ældre opstart med initialize.
+const NY_VERSION = "2026-07-28";
+
 function haandter(b) {
   const { id, method, params = {} } = b;
-  const svar = (result) => id !== undefined && send({ jsonrpc: "2.0", id, result });
+  const ny = params?._meta?.["io.modelcontextprotocol/protocolVersion"] === NY_VERSION;
+  const svar = (result) => id !== undefined && send({ jsonrpc: "2.0", id, result: ny ? { resultType: "complete", ...result } : result });
   const fejl = (code, message) => id !== undefined && send({ jsonrpc: "2.0", id, error: { code, message } });
 
+  if (method === "server/discover") {
+    return svar({
+      supportedVersions: [NY_VERSION],
+      capabilities: { tools: {} },
+      instructions: INSTRUKTIONER,
+      _meta: { "io.modelcontextprotocol/serverInfo": SERVER_INFO },
+    });
+  }
   if (method === "initialize") {
     return svar({
       protocolVersion: params.protocolVersion || "2025-06-18",
       capabilities: { tools: { listChanged: false } },
-      serverInfo: { name: "havegrej-ordresystem", title: "Havegrejs ordresystem (demo)", version: "1.0.0" },
-      instructions:
-        "Havegrejs ordresystem. Brug find_ordrer og hent_ordre til at slå op. Ordresystemet kender ikke pakkens aktuelle placering. Den står hos FynFragt på http://localhost:" +
-        PORT +
-        ". send_kundemail sender en mail til kunden og må kun bruges, når brugeren har bedt om det.",
+      serverInfo: SERVER_INFO,
+      instructions: INSTRUKTIONER,
     });
   }
   if (method === "ping") return svar({});

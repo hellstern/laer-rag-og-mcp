@@ -69,6 +69,7 @@ nav:
       - Ekstra opgaver: rag/ekstra-opgaver.md
   - 3. MCP:
       - mcp/index.md
+      - Hvad kan en server tilbyde?: mcp/server-tilbyder.md
       - Kobl en MCP-server på OpenCode: mcp/opencode.md
       - Hvad må agenten?: mcp/rettigheder.md
       - "Demo: Havegrejs kundeservice-agent": mcp/demo.md

@@ -31,6 +31,26 @@ Reglerne læses oppefra og ned, og den sidste regel, der passer, vinder. Se ogs�
     4. Stil et spørgsmål om Excel. Spørger agenten nu, før den bruger serveren?
     5. Vælg **Deny** én gang. Hvad gør agenten så?
 
+## Fire måder at holde et menneske med
+
+Værktøjer bestemmer modellen selv over. Derfor beskriver MCP-standarden fire måder, programmet kan give dig kontrollen tilbage på. Du kender dem allerede fra OpenCode:
+
+| Standarden siger | I OpenCode |
+| --- | --- |
+| Vis, hvilke værktøjer der findes, og lad brugeren slå dem fra | `/mcps` viser serverne. `"disabled": true` slår en server fra, og `deny` slår et værktøj fra |
+| Godkendelse, hver gang et værktøj bruges | `ask` |
+| Forhåndsgodkend handlinger, der er sikre | `allow` |
+| En log over alle værktøjskald og deres resultat | Værktøjskaldene i samtalen, som du kan folde ud |
+
+Når du vurderer et andet AI-program hos en kunde, så spørg efter de samme fire ting. Mangler en af dem, er det et problem, når serveren kan handle.
+
+## Når serveren spørger dig
+
+En server kan også selv stoppe midt i et værktøjskald og bede dig om noget, f.eks. "Bekræft, at mailen skal sendes til 14 kunder" eller "Vælg leveringsdag". Det kaldes **elicitation**. Programmet viser spørgsmålet som en lille formular, og du kan svare, afvise eller annullere.
+
+!!! warning "Aldrig adgangskoder i en formular"
+    Standarden siger, at en server ikke må bede om adgangskoder, API-nøgler eller kortoplysninger i sådan en formular. Den slags skal ske via et link, du åbner i browseren, så det aldrig når frem til modellen. Beder en server om din adgangskode i chatten, så stop.
+
 ## En regel er et ønske, en rettighed er en lås
 
 Du kan skrive i instruktionerne: "Brug aldrig værktøjet til at slette ordrer." Modellen følger det som regel, men ikke altid. Er værktøjet slået fra med `deny`, kan agenten ikke bruge det, uanset hvad den finder på. Det, agenten aldrig må, skal den ikke have rettigheden til.
