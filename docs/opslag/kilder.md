@@ -21,6 +21,10 @@
 
 ## Sikkerhed
 
+- Model Context Protocol: [Security Best Practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices). Bl.a. lokale servere og mindste rettighed ved login
+- Model Context Protocol: [The MCP Registry](https://modelcontextprotocol.io/registry/about). Hvad kataloget tjekker, og hvad det ikke tjekker
+- Model Context Protocol: [MCP Apps](https://modelcontextprotocol.io/extensions/apps/overview). Interaktive skærmbilleder i samtalen
+
 - OWASP: [Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/). Om prompt injection og om agenter med for mange rettigheder
 
 ## De andre kurser
