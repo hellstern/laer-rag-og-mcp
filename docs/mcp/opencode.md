@@ -4,6 +4,8 @@ Du kobler Microsoft Learn MCP-serveren på OpenCode og ser forskellen på et sva
 
 **Tid:** ca. 30 minutter · **Du skal bruge:** OpenCode. Har du ikke det, så se [Installér OpenCode](https://hellstern.github.io/laer-opencode/start/installer/) i Lær OpenCode.
 
+![Du stiller et spørgsmål i OpenCode. Modellen vælger selv værktøjer, og rettighederne i opencode.json bestemmer, hvad den må: søge via mslearn må den gerne, rette filer skal den spørge om, og egen websøgning og terminal må den ikke. OpenCode har én klient til MCP-serveren Microsoft Learn, der ligger på nettet og ikke kræver login. Den har tre værktøjer, der alle kun læser: docs_search, code_sample_search og docs_fetch. De slår op i dokumentationen på learn.microsoft.com, og svaret kommer med et link til kilden. OpenCodes egen websøgning er slået fra, så svaret kun kan komme fra mslearn.](../billeder/mcp-mslearn.svg)
+
 ## Trin 1: Hent mappen
 
 Hent [mcp-eksempel.zip](../filer/mcp-eksempel.zip), og pak den ud, f.eks. i din Dokumenter-mappe. Den indeholder én fil, der betyder noget: `opencode.json`.
