@@ -54,7 +54,7 @@ Her er filen fra mappen `lyngholt-personalehaandbog`:
 
 Reglerne læses oppefra og ned, og **den sidste regel, der passer, vinder**. Det bruger du, når du vil slå noget fra generelt og kun åbne for én ting. Se f.eks. opgave 5 i [Ekstra opgaver til RAG](../rag/ekstra-opgaver.md).
 
-Filen i mappen `mcp-eksempel` har de samme rettigheder plus en del, der hedder `"mcp"`. Den er forklaret linje for linje på [Kobl en MCP-server på OpenCode](../mcp/opencode.md).
+Filen i mappen `mcp-eksempel` er strammere. Den slår alle værktøjer fra og åbner kun for MCP-serveren `mslearn`, og den har en agent, der kun svarer på spørgsmål om Microsofts produkter. Den er forklaret linje for linje på [Kobl en MCP-server på OpenCode](../mcp/opencode.md).
 
 ## Sådan opretter du filen
 

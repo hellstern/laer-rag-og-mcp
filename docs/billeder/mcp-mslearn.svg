@@ -31,7 +31,7 @@
 <rect x="188" y="200" width="234" height="132" rx="10" fill="#FFF7EC" stroke="#E8B26A"/>
 <text x="202" y="222" font-size="13" font-weight="700" fill="#8A4B0F">opencode.json: rettigheder</text>
 <circle cx="208" cy="245" r="5" fill="#2E9E5B"/><text x="220" y="249" font-size="12" fill="#1d2a3f">Søg via mslearn: må gerne</text>
-<circle cx="208" cy="270" r="5" fill="#D9822B"/><text x="220" y="274" font-size="12" fill="#1d2a3f">Rette filer: spørg først</text>
+<circle cx="208" cy="270" r="5" fill="#D9822B"/><text x="220" y="274" font-size="12" fill="#1d2a3f">Rette filer: nej</text>
 <circle cx="208" cy="295" r="5" fill="#C0392B"/><text x="220" y="299" font-size="12" font-weight="700" fill="#8A1F14">Egen websøgning: nej</text>
 <circle cx="208" cy="320" r="5" fill="#C0392B"/><text x="220" y="324" font-size="12" fill="#1d2a3f">Terminal: nej</text>
 
