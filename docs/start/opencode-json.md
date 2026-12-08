@@ -207,7 +207,7 @@ Har du begge filer, slår OpenCode dem sammen. Står den samme indstilling i beg
     }
     ```
 
-    Den første regel spærrer alt: nettet, terminalen, Execute, underagenter og alle MCP-servere. Reglerne under den åbner for at læse og søge i filer, rette efter at have spurgt, stille dig spørgsmål og bruge skills. Skal agenten bruge mere, f.eks. Energi Data Service eller en MCP-server i samleopgaven, tilføjer du en `allow`-regel for netop det sidst i listen.
+    Den første regel spærrer alt: nettet, terminalen, Execute, underagenter og alle MCP-servere. Reglerne under den åbner for at læse og søge i filer, rette efter at have spurgt, stille dig spørgsmål og bruge skills. Skal agenten bruge mere, f.eks. en MCP-server i samleopgaven, tilføjer du en `allow`-regel for netop det sidst i listen. Til en enkelt adresse på nettet skal du bruge to regler: `webfetch` med `"*"` og `ask`, og derefter `webfetch` med adressen og `allow`. Uden den første skjuler OpenCode værktøjet helt. Se trin 2 i [samleopgaven](../samleopgave/index.md#trin-2-hent-elpriserne-api).
 
     Genstart OpenCode, og test med pizzaopskriften igen. Bed den også om at køre kommandoen `dir`. Begge dele skal blive afvist.
 

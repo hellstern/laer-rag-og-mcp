@@ -87,12 +87,22 @@ Morgendagens priser udgives omkring kl. 13. Før da får du `"total": 0` og en t
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "question", "resource": "*", "effect": "allow" },
     { "action": "skill", "resource": "*", "effect": "allow" },
+    { "action": "webfetch", "resource": "*", "effect": "ask" },
     { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" }
   ]
 }
 ```
 
-Den nye regel er den sidste. I OpenCode gælder den sidste regel, der passer. Først er alt forbudt. Bagefter er Energi Data Service tilladt. Flytter du den nye regel op over reglen med `"*"`, er alt forbudt igen.
+Der er to nye regler sidst i listen. I OpenCode gælder den sidste regel, der passer:
+
+| Regel | Betyder |
+| --- | --- |
+| `webfetch` med `"*"` og `ask` | Agenten får værktøjet til at hente sider på nettet, men skal spørge dig, før den bruger det |
+| `webfetch` med Energi Data Service og `allow` | Netop denne adresse må den hente uden at spørge |
+
+Den første af de to regler er nødvendig. Er `webfetch` kun forbudt via reglen med `"*"` øverst, skjuler OpenCode værktøjet helt for agenten, og så hjælper det ikke at tillade én adresse. Agenten vil så svare, at den ikke har et værktøj til at hente fra nettet.
+
+Rækkefølgen betyder noget. Flytter du reglerne op over reglen med `"*"` og `deny`, er alt forbudt igen. Browseren i appen og dine egne MCP-servere er stadig spærret.
 
 Luk OpenCode, og åbn det igen, så filen bliver læst. Start en ny samtale, og skriv:
 
@@ -142,6 +152,7 @@ Fjordvasks ordrer og maskiner står i produktionssystemet. Det har en MCP-server
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "question", "resource": "*", "effect": "allow" },
     { "action": "skill", "resource": "*", "effect": "allow" },
+    { "action": "webfetch", "resource": "*", "effect": "ask" },
     { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" },
     { "action": "fjordvask_*", "resource": "*", "effect": "allow" },
     { "action": "fjordvask_gem_dagsplan", "resource": "*", "effect": "ask" }
@@ -340,6 +351,7 @@ Tal om det i parret, og skriv et kort svar til hvert spørgsmål:
 | Problem | Prøv |
 | --- | --- |
 | Ingen poster fra Energi Data Service (`"total": 0`) | Morgendagens priser udgives omkring kl. 13. Før da: brug `start=StartOfDay` og `end=StartOfDay%2BP1D` for at hente i dag. Se trin 2 |
+| Agenten siger, at den ikke har et værktøj til at hente fra nettet | Reglen `{ "action": "webfetch", "resource": "*", "effect": "ask" }` mangler. Den skal stå lige før reglen for Energi Data Service. Se trin 2 |
 | Agenten må ikke hente elpriserne | Tjek, at linjen med `https://api.energidataservice.dk/*` står efter linjen med `"*"` og `deny`. Luk OpenCode helt, og åbn det igen. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode) |
 | Agenten går på nettet, selv om det er slået fra | Tjek, at `"plugin": ["-opencode.browser"]` står i filen. Ellers er det en MCP-server fra din egen opsætning. Se [Filen opencode.json](../start/opencode-json.md#filen-for-hele-computeren) |
 | `fjordvask` står ikke som forbundet | Tjek `node --version` i en terminal. Tjek, at du har åbnet mappen `fjordvask` og ikke en mappe over den. Luk og åbn OpenCode |
