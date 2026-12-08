@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<defs>
+  <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker>
+</defs>
+<rect x="2" y="2" width="896" height="596" rx="14" fill="#F4F7FC"/>
+
+<!-- API øverst -->
+<rect x="300" y="24" width="300" height="92" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="300" y="24" width="300" height="6" rx="3" fill="#2E9E5B"/>
+<rect x="314" y="42" width="44" height="20" rx="10" fill="#E3F4EA"/><text x="336" y="56" text-anchor="middle" font-size="11" font-weight="700" fill="#2E7D4F">API</text>
+<text x="368" y="57" font-size="15" font-weight="700" fill="#0C2460">DMI, frie data</text>
+<text x="314" y="82" font-size="12" fill="#5a6378">Nedbør pr. døgn i Hedensted Kommune</text>
+<text x="314" y="100" font-size="12" fill="#5a6378">Offentlig adresse. Intet login. Kun læse</text>
+<line x1="450" y1="120" x2="450" y2="176" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<text x="460" y="152" font-size="11.5" fill="#5a6378">webfetch, kun denne adresse</text>
+
+<!-- RAG til venstre -->
+<rect x="24" y="180" width="230" height="220" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="24" y="180" width="6" height="220" rx="3" fill="#2484FC"/>
+<rect x="42" y="196" width="48" height="20" rx="10" fill="#EAF2FF"/><text x="66" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="#1F5FC8">RAG</text>
+<text x="100" y="211" font-size="15" font-weight="700" fill="#0C2460">Dokumenter</text>
+<text x="42" y="242" font-size="12" fill="#1d2a3f">betingelser-2026.md</text>
+<text x="42" y="262" font-size="12" fill="#8a94a6" text-decoration="line-through">betingelser-2025.md</text>
+<text x="42" y="282" font-size="12" fill="#1d2a3f">prisliste-2026.md</text>
+<text x="42" y="302" font-size="12" fill="#1d2a3f">faq.md</text>
+<text x="42" y="322" font-size="12" fill="#C0392B" text-decoration="line-through">loenliste-reception-2026.md</text>
+<text x="42" y="352" font-size="11.5" fill="#5a6378">Afbestilling, regngaranti, hunde,</text>
+<text x="42" y="368" font-size="11.5" fill="#5a6378">priser og praktiske svar</text>
+<text x="42" y="384" font-size="11.5" fill="#C0392B">Lønlisten hører ikke til her</text>
+<line x1="258" y1="290" x2="316" y2="290" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<!-- Agenten i midten -->
+<rect x="320" y="180" width="260" height="220" rx="12" fill="#fff" stroke="#b9c8e4" stroke-width="1.5"/>
+<text x="340" y="210" font-size="19" font-weight="700" fill="#0C2460">OpenCode</text>
+<text x="340" y="228" font-size="12" fill="#5a6378">/solskin:morgenrunde</text>
+<rect x="338" y="242" width="224" height="52" rx="10" fill="#0C2460"/>
+<text x="450" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Modellen</text>
+<text x="450" y="282" text-anchor="middle" font-size="11.5" fill="#c8d4ee">læser, tjekker og skriver udkast</text>
+<rect x="338" y="306" width="224" height="80" rx="10" fill="#FFF7EC" stroke="#E8B26A"/>
+<text x="352" y="326" font-size="12.5" font-weight="700" fill="#8A4B0F">opencode.json</text>
+<text x="352" y="344" font-size="11.5" fill="#1d2a3f">Nettet: kun DMI</text>
+<text x="352" y="360" font-size="11.5" fill="#1d2a3f">Gem svarudkast: spørg først</text>
+<text x="352" y="376" font-size="11.5" fill="#1d2a3f">Giv refusion: spærret</text>
+
+<!-- MCP til højre -->
+<rect x="646" y="150" width="230" height="280" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="646" y="150" width="6" height="280" rx="3" fill="#2484FC"/>
+<rect x="664" y="166" width="48" height="20" rx="10" fill="#EAF2FF"/><text x="688" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#1F5FC8">MCP</text>
+<text x="722" y="181" font-size="15" font-weight="700" fill="#0C2460">Booking</text>
+<text x="664" y="202" font-size="11.5" fill="#5a6378">solskin · lokal server</text>
+<text x="664" y="222" font-size="10.5" font-weight="700" fill="#5a6378">VÆRKTØJER · modellen</text>
+<rect x="660" y="228" width="204" height="24" rx="6" fill="#F4F7FC"/>
+<text x="670" y="245" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">hent_henvendelser</text>
+<rect x="814" y="232" width="42" height="16" rx="8" fill="#E3F4EA"/><text x="835" y="244" text-anchor="middle" font-size="9" font-weight="700" fill="#2E7D4F">LÆSE</text>
+<rect x="660" y="256" width="204" height="24" rx="6" fill="#F4F7FC"/>
+<text x="670" y="273" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">hent_booking</text>
+<rect x="814" y="260" width="42" height="16" rx="8" fill="#E3F4EA"/><text x="835" y="272" text-anchor="middle" font-size="9" font-weight="700" fill="#2E7D4F">LÆSE</text>
+<rect x="660" y="284" width="204" height="24" rx="6" fill="#FFF7EC" stroke="#E8B26A"/>
+<text x="670" y="301" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">gem_svarudkast</text>
+<rect x="814" y="288" width="42" height="16" rx="8" fill="#FCE7D3"/><text x="835" y="300" text-anchor="middle" font-size="9" font-weight="700" fill="#A85A14">SPØRG</text>
+<rect x="660" y="312" width="204" height="24" rx="6" fill="#FDECEA" stroke="#E6A39B"/>
+<text x="670" y="329" font-size="11" font-family="Consolas, Menlo, monospace" fill="#8a94a6" text-decoration="line-through">giv_refusion</text>
+<rect x="808" y="316" width="48" height="16" rx="8" fill="#F8D7D3"/><text x="832" y="328" text-anchor="middle" font-size="9" font-weight="700" fill="#A8322A">SPÆRRET</text>
+<text x="664" y="356" font-size="10.5" font-weight="700" fill="#5a6378">RESSOURCER · programmet</text>
+<text x="664" y="372" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">hytteoversigt, driftsbeskeder</text>
+<text x="664" y="396" font-size="10.5" font-weight="700" fill="#5a6378">PROMPT · dig</text>
+<text x="664" y="412" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">morgenrunde</text>
+<line x1="584" y1="290" x2="642" y2="290" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+
+<!-- Skill nederst -->
+<rect x="250" y="450" width="400" height="128" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="250" y="450" width="400" height="6" rx="3" fill="#7B5CD6"/>
+<rect x="266" y="468" width="48" height="20" rx="10" fill="#EFEAFB"/><text x="290" y="482" text-anchor="middle" font-size="11" font-weight="700" fill="#5B3FB8">SKILL</text>
+<text x="324" y="483" font-size="15" font-weight="700" fill="#0C2460">indbakke</text>
+<text x="400" y="483" font-size="11.5" font-family="Consolas, Menlo, monospace" fill="#5a6378">SKILL.md + tone.md</text>
+<text x="266" y="510" font-size="12" fill="#1d2a3f">Opskriften: rækkefølgen, reglerne og formen.</text>
+<text x="266" y="528" font-size="12" fill="#1d2a3f">tone.md er receptionens referencefil om tonen.</text>
+<text x="266" y="552" font-size="11.5" fill="#5a6378">Testet mod et testsæt, du skriver, før du kører</text>
+<line x1="450" y1="404" x2="450" y2="446" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+</svg>

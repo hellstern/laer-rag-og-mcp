@@ -1,0 +1,14 @@
+Samleopgave i kurset Lær RAG og MCP: Solskin Campings indbakke
+
+dokumenter/              Solskins betingelser, prisliste og svar på spørgsmål. Det er agentens viden (RAG).
+                         Læg mærke til, hvad der ligger her. Ikke alt hører hjemme i mappen
+server/                  Solskins bookingsystem som MCP-server. Kræver Node.js 18 eller nyere
+.opencode/skills/indbakke/tone.md
+                         Receptionens regler for tonen. Din skill skal bruge den
+opencode.json            Rettigheder. Her tilføjer du selv API'en og MCP-serveren undervejs
+udkast/                  Her lander svarudkastene, når de gemmes. Mappen oprettes første gang
+
+Du skriver selv skill'en i .opencode/skills/indbakke/SKILL.md.
+Alle firmaer, personer, bookinger og mails er opdigtede. Nedbøren er rigtig og hentes fra DMI.
+
+Vejledning: https://hellstern.github.io/laer-rag-og-mcp/samleopgave/solskin/

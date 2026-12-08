@@ -38,7 +38,7 @@ Se [Hvis noget går galt](../mcp/demo.md#hvis-noget-gar-galt) på siden med demo
 
 ## Samleopgaven
 
-Se [Hvis noget går galt](../samleopgave/index.md#hvis-noget-gar-galt) i samleopgaven.
+Se [Hvis noget går galt](../samleopgave/index.md#hvis-noget-gar-galt) i Fjordvask og [Hvis noget går galt](../samleopgave/solskin.md#hvis-noget-gar-galt) i Solskin.
 
 ## Når intet virker
 

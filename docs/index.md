@@ -47,9 +47,9 @@ Kobl AI'en til et system. Prøv det i OpenCode, styr rettighederne, og forbered 
 </div>
 
 <div class="kort" markdown>
-[4. Samleopgave](samleopgave/index.md)
+[4. Samleopgaver](samleopgave/index.md)
 
-RAG, API, MCP og en skill i én opgave: en agent, der lægger morgendagens plan for et vaskeri. Ca. 2 timer.
+RAG, API, MCP og en skill i én opgave. [Fjordvask](samleopgave/index.md): en agent, der lægger morgendagens plan for et vaskeri. [Solskin](samleopgave/solskin.md): en agent, der svarer gæsterne på en campingplads. Ca. 2 timer hver.
 </div>
 
 <div class="kort" markdown>

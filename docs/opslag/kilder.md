@@ -33,7 +33,10 @@
 - [Lær skills](https://hellstern.github.io/laer-skills/). Byg dine egne skills
 - [Ordliste](https://hellstern.github.io/laer-ordliste/). Alle begreber fra AI-forløbet
 
-## Samleopgaven
+## Samleopgaverne
+
+- DMI: [Frie data](https://www.dmi.dk/friedata/). Gratis API med vejrdata uden login, bl.a. nedbør pr. kommune (Climate Data, municipalityValue)
+- OpenCode: [MCP servers](https://opencode.ai/docs/mcp-servers/). Prompts som `/server:prompt` og rettigheder til ressourcer
 
 - Energinet: [Energi Data Service](https://www.energidataservice.dk/). Gratis API med elpriser, datasættet DayAheadPrices
 - OpenCode: [Permissions](https://opencode.ai/docs/permissions/). Den sidste regel, der passer, gælder
