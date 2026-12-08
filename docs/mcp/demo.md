@@ -135,6 +135,7 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugin": ["-opencode.browser"],
   "mcp": {
     "servers": {
       "havegrej": {

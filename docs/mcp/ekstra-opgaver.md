@@ -84,6 +84,7 @@ På [Hvad er MCP?](index.md) stod der, at en løsning kan bruge begge: RAG til p
     ```json
     {
       "$schema": "https://opencode.ai/config.json",
+      "plugin": ["-opencode.browser"],
       "mcp": {
         "servers": {
           "mslearn": {

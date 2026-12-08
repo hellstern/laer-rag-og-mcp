@@ -13,6 +13,7 @@ Hent [mcp-eksempel.zip](../filer/mcp-eksempel.zip), og pak den ud, f.eks. i din 
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugin": ["-opencode.browser"],
   "mcp": {
     "servers": {
       "mslearn": {
@@ -42,6 +43,7 @@ Filen består af tre dele:
 
 | Del | Betyder |
 | --- | --- |
+| `"plugin"` | Slår browseren i OpenCodes app fra. Se [Filen opencode.json](../start/opencode-json.md#sadan-lser-du-filen) |
 | `"mcp"` | Kobler MCP-serveren `mslearn` på |
 | `"permissions"` | Låser, hvilke værktøjer agenten må bruge |
 | `"agents"` | Laver en agent, der hedder `mslearn`, med sin egen systemprompt |

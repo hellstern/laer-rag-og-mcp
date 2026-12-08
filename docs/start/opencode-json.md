@@ -35,6 +35,7 @@ Her er filen fra mappen `lyngholt-personalehaandbog`:
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugin": ["-opencode.browser"],
   "permissions": [
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "deny" },
@@ -47,12 +48,20 @@ Her er filen fra mappen `lyngholt-personalehaandbog`:
 | Linje | Betyder |
 | --- | --- |
 | `"$schema"` | Fortæller, hvilket format filen følger. Gør, at nogle editorer kan finde fejl i filen. Lad den stå |
+| `"plugin": ["-opencode.browser"]` | Slår browseren i OpenCodes app fra. Se boksen nedenfor |
 | `"permissions"` | Listen over rettigheder. Hver linje er én regel |
 | `"action"` | Hvad reglen handler om: `edit` er at ændre filer, `shell` er at køre kommandoer, `webfetch` er at hente en side på nettet, `websearch` er at søge på nettet |
 | `"resource"` | Hvad reglen gælder for. `*` betyder alt |
 | `"effect"` | `allow` betyder, at agenten må. `ask` betyder, at den skal spørge dig. `deny` betyder, at den ikke må |
 
 Reglerne læses oppefra og ned, og **den sidste regel, der passer, vinder**. Det bruger du, når du vil slå noget fra generelt og kun åbne for én ting. Se f.eks. opgave 5 i [Ekstra opgaver til RAG](../rag/ekstra-opgaver.md).
+
+!!! warning "Fakta: Appens browser går uden om rettighederne"
+    OpenCodes app til Windows og Mac har en indbygget browser i panelet til højre. Agenten kan styre den med værktøjer, der hedder `browser_...`, f.eks. `browser_tabs_open`. På grund af en fejl i OpenCode bliver browseren ikke stoppet af rettighederne i `opencode.json`, heller ikke af en regel, der forbyder alt. Appen giver selv browseren lov, og den regel kommer efter dine.
+
+    Derfor står linjen `"plugin": ["-opencode.browser"]` i alle kursets filer. Den fjerner browseren helt fra projektet. Bruger du OpenCode i terminalen, gør linjen ingen forskel.
+
+    **Sådan tester du det.** Skriv "Gå på nettet og find en pizzaopskrift" i en ny samtale. Se ikke kun på, hvad agenten svarer, men på panelet til højre. Uden linjen kan der åbne sig en fane med en opskriftsside, mens agenten skriver, at den ikke kan komme på nettet. Med linjen åbner der ingen fane, og der står ingen `browser_`-værktøjer under **Used**.
 
 Filen i mappen `mcp-eksempel` er strammere. Den slår alle værktøjer fra og åbner kun for MCP-serveren `mslearn`, og den har en agent, der kun svarer på spørgsmål om Microsofts produkter. Den er forklaret linje for linje på [Kobl en MCP-server på OpenCode](../mcp/opencode.md).
 
@@ -174,19 +183,33 @@ Den fil, du lægger i en mappe, gælder kun for den mappe. OpenCode kan også ha
 Har du begge filer, slår OpenCode dem sammen. Står den samme indstilling i begge, vinder filen i projektmappen. Det er derfor, kurset lægger reglerne i mappen: Så ved du præcis, hvad der gælder, når du åbner den.
 
 !!! warning "Fakta: Dine egne MCP-servere er ikke omfattet af `webfetch`"
-    Har du selv koblet MCP-servere på i filen for hele computeren, f.eks. en browser, er de også med i kursets mapper. Reglerne for `webfetch` og `websearch` gælder kun OpenCodes egne værktøjer til nettet. Et MCP-værktøj har sit eget navn, `<server>_<værktøj>`, så det bliver ikke stoppet.
+    Har du selv koblet MCP-servere på i filen for hele computeren, f.eks. OpenCode Browse, er de også med i kursets mapper. Reglerne for `webfetch` og `websearch` gælder kun OpenCodes egne værktøjer til nettet. Et MCP-værktøj har sit eget navn, `<server>_<værktøj>`, så det bliver ikke stoppet.
 
-    Det ser sådan ud: Du har slået nettet fra, men når du skriver "Gå på nettet og find en pizzaopskrift", finder agenten den alligevel. Fold værktøjskaldet ud. Står der f.eks. `browse_navigate` i stedet for `webfetch`, er det en MCP-server fra din egen opsætning.
+    Som standard kalder agenten dine MCP-servere gennem værktøjet **Execute** (Code Mode). Den skriver et lille stykke kode, der kalder serverens værktøjer. Så står der kun `Execute` under **Used**, og en regel for `<server>_*` bliver ikke ramt. Kursets egne servere har `"codemode": false`, så de vises hver for sig.
 
     **Find dine servere.** Skriv `opencode debug config` i en terminal i projektmappen. Se efter `"mcp"` under filen i `.config\opencode`. Navnene under `"servers"` er dine MCP-servere.
 
-    **Spær dem i projektmappen.** Tilføj én linje pr. server sidst i listen under `permissions`. Hedder serveren `browse`, ser det sådan ud:
+    **Den sikre løsning: forbyd alt, og tillad det, agenten skal bruge.** Så er du dækket, også mod værktøjer, du ikke kender navnet på. Til RAG-opgaverne ser filen sådan ud:
 
     ```json
-    { "action": "browse_*", "resource": "*", "effect": "deny" }
+    {
+      "$schema": "https://opencode.ai/config.json",
+      "plugin": ["-opencode.browser"],
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" },
+        { "action": "edit", "resource": "*", "effect": "ask" },
+        { "action": "question", "resource": "*", "effect": "allow" },
+        { "action": "skill", "resource": "*", "effect": "allow" }
+      ]
+    }
     ```
 
-    Genstart OpenCode, og prøv igen. Nu skal kaldet blive afvist.
+    Den første regel spærrer alt: nettet, terminalen, Execute, underagenter og alle MCP-servere. Reglerne under den åbner for at læse og søge i filer, rette efter at have spurgt, stille dig spørgsmål og bruge skills. Skal agenten bruge mere, f.eks. Energi Data Service eller en MCP-server i samleopgaven, tilføjer du en `allow`-regel for netop det sidst i listen.
+
+    Genstart OpenCode, og test med pizzaopskriften igen. Bed den også om at køre kommandoen `dir`. Begge dele skal blive afvist.
 
 !!! abstract "Det vigtigste"
     - `opencode.json` ligger i projektmappen og bestemmer, hvad agenten må, og hvilke MCP-servere den er koblet på

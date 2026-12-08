@@ -14,7 +14,8 @@
 | --- | --- |
 | Agenten åbner ingen filer | Skriv i opgaven: "Læs filerne i mappen først." Tjek, at du har åbnet den rigtige mappe som projekt |
 | Agenten vil gå på nettet | Tjek, at `opencode.json` ligger i mappen. Den slår `webfetch` og `websearch` fra |
-| Agenten går på nettet, selv om det er slået fra | Fold værktøjskaldet ud. Er det ikke `webfetch` eller `websearch`, er det en MCP-server fra din egen opsætning. Se [Dine egne MCP-servere](../start/opencode-json.md#filen-for-hele-computeren) |
+| Agenten går på nettet, selv om det er slået fra | Fold værktøjskaldet ud. Står der `browser_`, er det appens browser: tjek, at `"plugin": ["-opencode.browser"]` står i filen. Står der `Execute` eller et andet navn, er det en MCP-server fra din egen opsætning. Se [Filen opencode.json](../start/opencode-json.md#filen-for-hele-computeren) |
+| Agenten siger, at den ikke kan komme på nettet, men der åbner en fane i panelet | Det er appens browser. Tilføj `"plugin": ["-opencode.browser"]` efter `$schema`, og genstart OpenCode helt |
 | En rettelse i `opencode.json` virker ikke | OpenCode læser kun filen ved start. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode) |
 | Svarene svinger meget | Prøv en anden gratis model. Se [Modeller og dine data](https://hellstern.github.io/laer-opencode/start/modeller-og-data/) |
 

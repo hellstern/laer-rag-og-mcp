@@ -78,6 +78,7 @@ Morgendagens priser udgives omkring kl. 13. Før da får du `"total": 0` og en t
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugin": ["-opencode.browser"],
   "permissions": [
     { "action": "edit", "resource": "*", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "deny" },
@@ -119,6 +120,7 @@ Fjordvasks ordrer og maskiner står i produktionssystemet. Det har en MCP-server
 ```json
 {
   "$schema": "https://opencode.ai/config.json",
+  "plugin": ["-opencode.browser"],
   "mcp": {
     "servers": {
       "fjordvask": {
@@ -332,7 +334,7 @@ Tal om det i parret, og skriv et kort svar til hvert spørgsmål:
 | --- | --- |
 | Ingen poster fra Energi Data Service (`"total": 0`) | Morgendagens priser udgives omkring kl. 13. Før da: brug `start=StartOfDay` og `end=StartOfDay%2BP1D` for at hente i dag. Se trin 2 |
 | Agenten må ikke hente elpriserne | Tjek, at linjen med `https://api.energidataservice.dk/*` står efter linjen med `"*"` og `deny`. Luk OpenCode helt, og åbn det igen. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode) |
-| Agenten går på nettet, selv om det er slået fra | Det er sandsynligvis en MCP-server fra din egen opsætning. Se [Dine egne MCP-servere](../start/opencode-json.md#filen-for-hele-computeren) |
+| Agenten går på nettet, selv om det er slået fra | Tjek, at `"plugin": ["-opencode.browser"]` står i filen. Ellers er det en MCP-server fra din egen opsætning. Se [Filen opencode.json](../start/opencode-json.md#filen-for-hele-computeren) |
 | `fjordvask` står ikke som forbundet | Tjek `node --version` i en terminal. Tjek, at du har åbnet mappen `fjordvask` og ikke en mappe over den. Luk og åbn OpenCode |
 | OpenCode starter ikke efter ændringen | Der er en fejl i `opencode.json`, typisk et komma for meget eller for lidt. Kopiér hele filen fra trinnet igen |
 | Agenten finder ikke skill'en | Filen skal ligge i `.opencode/skills/dagsplan/SKILL.md`, og description skal være udfyldt. Start en ny samtale |
