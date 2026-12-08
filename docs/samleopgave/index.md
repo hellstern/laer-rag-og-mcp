@@ -57,13 +57,21 @@ Svar kun ud fra filerne i mappen dokumenter, og skriv, hvilken fil svaret står 
 
 En **API** er en adresse på nettet, hvor et program kan hente data i et fast format. Der er ingen samtale og intet login. Man spørger på en adresse og får tal tilbage. Energinet, som driver elnettet i Danmark, har en gratis API med elpriser: Energi Data Service.
 
-**Se selv først.** Åbn denne adresse i din browser. Den henter de første fire kvarterers priser i morgen i Vestdanmark (DK1):
+**Se selv først.** Åbn denne adresse i din browser. Den henter de første fire kvarterers priser i dag i Vestdanmark (DK1):
+
+```text
+https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay&end=StartOfDay%2BP1D&filter=%7B%22PriceArea%22:%5B%22DK1%22%5D%7D&sort=TimeDK%20asc&limit=4
+```
+
+Du får tekst i formatet JSON tilbage. Find felterne `TimeDK` (tidspunkt i dansk tid) og `DayAheadPriceDKK` (pris i kroner pr. MWh). Prisen gælder ét kvarter. Med `limit=4` får du kun den første time. Et helt døgn er 96 kvarterer.
+
+**Prøv så i morgen.** Dagsplanen skal bruge morgendagens priser. Dem får du ved at lægge en dag til både start og slut:
 
 ```text
 https://api.energidataservice.dk/dataset/DayAheadPrices?start=StartOfDay%2BP1D&end=StartOfDay%2BP2D&filter=%7B%22PriceArea%22:%5B%22DK1%22%5D%7D&sort=TimeDK%20asc&limit=4
 ```
 
-Du får tekst i formatet JSON tilbage. Find felterne `TimeDK` (tidspunkt i dansk tid) og `DayAheadPriceDKK` (pris i kroner pr. MWh). Prisen gælder ét kvarter. Er der ingen poster, er morgendagens priser ikke udgivet endnu. Det sker omkring kl. 13. Skift så `P1D` til `P0D` og `P2D` til `P1D` for at se i dag.
+Morgendagens priser udgives omkring kl. 13. Før da får du `"total": 0` og en tom liste i `records`. Det er ikke en fejl, priserne findes bare ikke endnu. Arbejder du med opgaven om formiddagen, så brug dagens priser. Agenten skal kunne klare begge dele.
 
 **Giv agenten lov.** Agenten må ikke gå på nettet. Nu skal den have lov til netop denne ene adresse. Erstat hele indholdet af `opencode.json` med:
 
@@ -89,6 +97,8 @@ Hent elpriserne for i morgen i DK1 fra Energi Data Service, datasættet DayAhead
 Adressen er https://api.energidataservice.dk/dataset/DayAheadPrices med
 start=StartOfDay%2BP1D, end=StartOfDay%2BP2D, filter={"PriceArea":["DK1"]},
 sort=TimeDK asc og limit=100.
+Er der ingen poster, er morgendagens priser ikke udgivet endnu. Hent så i dag
+med start=StartOfDay og end=StartOfDay%2BP1D, og sig tydeligt, hvilken dag priserne gælder.
 Vis de tre billigste og de tre dyreste timer mellem kl. 06 og 22 i kroner pr. kWh.
 ```
 
@@ -320,7 +330,7 @@ Tal om det i parret, og skriv et kort svar til hvert spørgsmål:
 
 | Problem | Prøv |
 | --- | --- |
-| Ingen poster fra Energi Data Service | Morgendagens priser udgives omkring kl. 13. Brug i dag i stedet. Se trin 2 |
+| Ingen poster fra Energi Data Service (`"total": 0`) | Morgendagens priser udgives omkring kl. 13. Før da: brug `start=StartOfDay` og `end=StartOfDay%2BP1D` for at hente i dag. Se trin 2 |
 | Agenten må ikke hente elpriserne | Tjek, at linjen med `https://api.energidataservice.dk/*` står efter linjen med `"*"` og `deny`. Luk og åbn OpenCode |
 | `fjordvask` står ikke som forbundet | Tjek `node --version` i en terminal. Tjek, at du har åbnet mappen `fjordvask` og ikke en mappe over den. Luk og åbn OpenCode |
 | OpenCode starter ikke efter ændringen | Der er en fejl i `opencode.json`, typisk et komma for meget eller for lidt. Kopiér hele filen fra trinnet igen |
