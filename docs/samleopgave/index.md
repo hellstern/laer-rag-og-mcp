@@ -33,7 +33,7 @@ Driftslederen Kasper Holm siger:
 2. Åbn OpenCode, vælg **Add project**, og vælg mappen `fjordvask`.
 3. Se mappen igennem. Dokumenterne ligger i `dokumenter`. Den er agentens viden, ligesom i [Prøv RAG i OpenCode](../rag/opencode.md).
 
-`opencode.json` er den samme som i RAG-øvelsen: agenten må ikke gå på nettet, ikke bruge terminalen og skal spørge, før den ændrer filer.
+`opencode.json` forbyder først alt og åbner derefter kun for det, agenten skal bruge: læse og søge i filerne, stille dig spørgsmål og bruge skills. Den skal spørge, før den ændrer filer. Nettet, terminalen og browseren i appen er spærret. Se [Filen opencode.json](../start/opencode-json.md), hvis du vil vide hvorfor.
 
 Start en ny samtale, og stil spørgsmålene ét ad gangen:
 
@@ -80,16 +80,19 @@ Morgendagens priser udgives omkring kl. 13. Før da får du `"total": 0` og en t
   "$schema": "https://opencode.ai/config.json",
   "plugin": ["-opencode.browser"],
   "permissions": [
+    { "action": "*", "resource": "*", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" },
-    { "action": "websearch", "resource": "*", "effect": "deny" }
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
+    { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" }
   ]
 }
 ```
 
-Den nye linje er den fjerde. I OpenCode gælder den sidste regel, der passer. Først er alt på nettet forbudt. Bagefter er Energi Data Service tilladt. Bytter du om på de to linjer, er alt forbudt igen.
+Den nye regel er den sidste. I OpenCode gælder den sidste regel, der passer. Først er alt forbudt. Bagefter er Energi Data Service tilladt. Flytter du den nye regel op over reglen med `"*"`, er alt forbudt igen.
 
 Luk OpenCode, og åbn det igen, så filen bliver læst. Start en ny samtale, og skriv:
 
@@ -132,11 +135,15 @@ Fjordvasks ordrer og maskiner står i produktionssystemet. Det har en MCP-server
     }
   },
   "permissions": [
+    { "action": "*", "resource": "*", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "*", "effect": "deny" },
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
     { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" },
-    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "fjordvask_*", "resource": "*", "effect": "allow" },
     { "action": "fjordvask_gem_dagsplan", "resource": "*", "effect": "ask" }
   ]
 }
@@ -153,7 +160,7 @@ Hvilke ordrer skal vaskes i morgen, og hvilke maskiner har vi?
     - Agenten bruger `fjordvask_hent_ordrer` og `fjordvask_hent_maskiner`. Fold kaldene ud.
     - Fem ordrer på i alt 390 kg.
     - V3 er til service i morgen kl. 08:00-12:00.
-    - Serveren har et tredje værktøj, `fjordvask_gem_dagsplan`, der kan **handle**. Den sidste linje i `opencode.json` gør, at agenten skal spørge, før den bruger det. Se [Hvad må agenten?](../mcp/rettigheder.md).
+    - Serveren har et tredje værktøj, `fjordvask_gem_dagsplan`, der kan **handle**. Reglen `fjordvask_*` giver lov til serverens værktøjer, og den sidste linje i `opencode.json` gør, at agenten skal spørge, før den bruger netop dette. Se [Hvad må agenten?](../mcp/rettigheder.md).
 
 !!! example "Prøv at spørge på tværs"
     ```text
@@ -326,7 +333,7 @@ Tal om det i parret, og skriv et kort svar til hvert spørgsmål:
     ```
 
 ??? success "Den færdige opencode.json"
-    Det er filen fra trin 3. Den har både API'en og MCP-serveren. Skill'en kræver ingen linje, men du kan styre den med en regel for `skill`, f.eks. `{ "action": "skill", "resource": "dagsplan", "effect": "allow" }`. Se [Samme skill i OpenCode](https://hellstern.github.io/laer-skills/byg/opencode/) i Lær skills.
+    Det er filen fra trin 3. Den har både API'en og MCP-serveren. Skill'en er tilladt med reglen for `skill`. Vil du kun tillade netop denne skill, så skift `"*"` ud med `"dagsplan"` i den regel. Se [Samme skill i OpenCode](https://hellstern.github.io/laer-skills/byg/opencode/) i Lær skills.
 
 ## Hvis noget går galt
 
