@@ -89,10 +89,10 @@ Filen ligger allerede i zip-filerne til kurset, så du behøver ikke at oprette 
 Kurset beder dig flere gange tilføje en regel. Gør det sådan:
 
 1. **Tag en kopi først.** Kopiér filen, og kald kopien f.eks. `opencode-kopi.json`. Så kan du altid gå tilbage. Du kan også pakke zip-filen ud igen.
-2. **Luk OpenCode.**
+2. **Luk OpenCode helt.** Se [Sådan genstarter du OpenCode](#sadan-genstarter-du-opencode) nedenfor.
 3. **Åbn filen** i Notesblok, TextEdit eller din editor.
 4. **Tilføj reglen** sidst i listen under `permissions`. Husk kommaet efter reglen før.
-5. **Gem filen**, og åbn OpenCode igen.
+5. **Gem filen**, og åbn OpenCode igen med projektmappen.
 6. **Tjek, at ændringen virker.** Står der en MCP-server i filen, så skriv `/mcps`. Har du ændret en rettighed, så bed agenten gøre noget, reglen gælder for, og se, om den spørger eller bliver afvist.
 
 ### Kommaet er den typiske fejl
@@ -118,6 +118,52 @@ Sådan ser listen ud, når du har tilføjet en regel sidst. Læg mærke til komm
 
 Er filen ødelagt, kan OpenCode ikke bruge den. Så virker reglerne eller MCP-serveren ikke, eller du får en fejl, når du åbner projektet. Sammenlign med eksemplerne på siden, eller start forfra med kopien.
 
+### Sådan genstarter du OpenCode
+
+OpenCode læser kun `opencode.json`, når programmet starter. Retter du i filen, mens OpenCode kører, sker der ingenting. Og lukker du kun vinduet, kan programmet stadig køre i baggrunden med de gamle regler.
+
+!!! info "Fakta: Luk OpenCode helt, og åbn det igen"
+
+    === "Windows-appen"
+
+        1. Luk vinduet.
+        2. Kig i meddelelsesområdet nederst til højre ved uret. Klik evt. på pilen **^** for at se alle ikoner. Ligger OpenCode der, så højreklik på ikonet og vælg **Afslut**.
+        3. Tryk **Ctrl+Shift+Esc** for at åbne **Jobliste**. Står OpenCode stadig under **Processer**, så markér den og klik på **Afslut opgave**.
+        4. Start OpenCode igen, og åbn projektmappen, f.eks. `Dokumenter\fjordvask`. Det skal være selve mappen med `opencode.json`, ikke en mappe over den.
+        5. Start en ny samtale. En samtale, der var i gang, kan have svar med fra før rettelsen.
+
+    === "Terminalen"
+
+        1. Skriv `/exit`, eller tryk **Ctrl+C**, til du er tilbage ved prompten.
+        2. Tjek, at intet kører i baggrunden. I PowerShell:
+
+            ```powershell
+            Get-Process *opencode* -ErrorAction SilentlyContinue
+            ```
+
+            Kommer der ingenting frem, er OpenCode lukket. Står der noget, så stop det med `Stop-Process -Name opencode -Force`.
+
+        3. Gå til projektmappen, og start igen:
+
+            ```powershell
+            cd $HOME\Documents\fjordvask
+            opencode
+            ```
+
+    === "Mac"
+
+        1. Tryk **Cmd+Q** i appen. Bruger du terminalen, så skriv `/exit`.
+        2. Åbn evt. **Aktivitetsovervågning**, og tjek, at OpenCode ikke står på listen.
+        3. Start OpenCode igen, og åbn projektmappen.
+
+    **Tjek, at reglerne er læst.** Åbn en terminal i projektmappen, og skriv:
+
+    ```powershell
+    opencode debug config
+    ```
+
+    Kommandoen viser alle de filer, OpenCode har læst, og hvad der står i dem. Din projektmappes `opencode.json` skal stå sidst med dine regler. Står den der ikke, ligger filen forkert, eller den hedder noget andet.
+
 !!! warning "Lad ikke agenten rette sine egne rettigheder uden at se efter"
     Agenten kan godt ændre `opencode.json`, hvis du beder den om det. Med reglen `edit` sat til `ask` spørger den først. Læs ændringen, før du godkender. En agent, der må rette i sine egne rettigheder, kan give sig selv mere adgang. Det gælder også, hvis en tekst i et dokument prøver at få den til det.
 
@@ -126,6 +172,21 @@ Er filen ødelagt, kan OpenCode ikke bruge den. Så virker reglerne eller MCP-se
 Den fil, du lægger i en mappe, gælder kun for den mappe. OpenCode kan også have en fil, der gælder alle projekter på din computer. Den ligger i mappen `.config/opencode` i din hjemmemappe.
 
 Har du begge filer, slår OpenCode dem sammen. Står den samme indstilling i begge, vinder filen i projektmappen. Det er derfor, kurset lægger reglerne i mappen: Så ved du præcis, hvad der gælder, når du åbner den.
+
+!!! warning "Fakta: Dine egne MCP-servere er ikke omfattet af `webfetch`"
+    Har du selv koblet MCP-servere på i filen for hele computeren, f.eks. en browser, er de også med i kursets mapper. Reglerne for `webfetch` og `websearch` gælder kun OpenCodes egne værktøjer til nettet. Et MCP-værktøj har sit eget navn, `<server>_<værktøj>`, så det bliver ikke stoppet.
+
+    Det ser sådan ud: Du har slået nettet fra, men når du skriver "Gå på nettet og find en pizzaopskrift", finder agenten den alligevel. Fold værktøjskaldet ud. Står der f.eks. `browse_navigate` i stedet for `webfetch`, er det en MCP-server fra din egen opsætning.
+
+    **Find dine servere.** Skriv `opencode debug config` i en terminal i projektmappen. Se efter `"mcp"` under filen i `.config\opencode`. Navnene under `"servers"` er dine MCP-servere.
+
+    **Spær dem i projektmappen.** Tilføj én linje pr. server sidst i listen under `permissions`. Hedder serveren `browse`, ser det sådan ud:
+
+    ```json
+    { "action": "browse_*", "resource": "*", "effect": "deny" }
+    ```
+
+    Genstart OpenCode, og prøv igen. Nu skal kaldet blive afvist.
 
 !!! abstract "Det vigtigste"
     - `opencode.json` ligger i projektmappen og bestemmer, hvad agenten må, og hvilke MCP-servere den er koblet på
