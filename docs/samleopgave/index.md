@@ -229,6 +229,54 @@ Kopiér tjeklisten ind i dit svar, og sæt kryds undervejs:
     - Hvordan skal man kunne se, hvor tallene kommer fra?
     - Hvad skal stå i description, så agenten finder skill'en, når nogen skriver "lav planen for i morgen"?
 
+??? success "Løsning: en færdig SKILL.md"
+    Prøv selv først. Brug løsningen til at sammenligne bagefter, eller kopiér den ind i `.opencode/skills/dagsplan/SKILL.md`, hvis du sidder fast. Der er flere gode løsninger. Det vigtigste er, at din skill får alle tjekpunkterne i trin 5 med.
+
+    ```markdown
+    ---
+    name: dagsplan
+    description: Brug denne skill, når jeg beder om Fjordvasks dagsplan, vaskeplan eller plan for maskinerne i morgen. Lægger vask og tørring i de billigste timer uden at nogen levering kommer for sent.
+    ---
+
+    # Dagsplan for Fjordvask
+
+    Du lægger morgendagens plan for Fjordvasks maskiner. Planen skal først og fremmest sikre, at alle leveringer når frem til tiden. Derefter skal strømmen være så billig som muligt.
+
+    ## Arbejdsgang
+
+    Kopiér tjeklisten ind i dit svar, og sæt kryds undervejs:
+
+    - [ ] 1. Hent morgendagens ordrer med fjordvask_hent_ordrer og maskinerne med fjordvask_hent_maskiner
+    - [ ] 2. Læs dokumenter/kundeaftaler-2026.md, dokumenter/vaskeprogrammer.md og dokumenter/driftsregler.md. Brug aldrig kundeaftaler-2024.md, den er erstattet
+    - [ ] 3. Hent elpriserne for i morgen i DK1 fra https://api.energidataservice.dk/dataset/DayAheadPrices med start=StartOfDay%2BP1D, end=StartOfDay%2BP2D, filter={"PriceArea":["DK1"]}, sort=TimeDK asc og limit=100. Er der ingen poster, så hent i dag med start=StartOfDay og end=StartOfDay%2BP1D, og skriv øverst i planen, at den bygger på dagens priser
+    - [ ] 4. Del hver ordre i omgange på højst 60 kg, og find program, tid og kWh for hver omgang i vaskeprogrammer.md
+    - [ ] 5. Find for hver kunde, hvornår tørretumbleren senest skal være færdig: leveringstiden minus 1 time og 30 minutter
+    - [ ] 6. Læg tørringen først, fordi den bruger mest strøm. Brug de billigste kvarterer mellem kl. 06:00 og 22:00, som når fristen
+    - [ ] 7. Læg vasken, så den slutter højst 2 timer før tørringen starter. Brug ikke V3 kl. 08:00-12:00. Vask og tør Rideklubbens hestedækner alene
+    - [ ] 8. Beregn prisen for hver omgang: kWh gange gennemsnittet af spotprisen i de kvarterer, maskinen kører, delt med 1.000
+    - [ ] 9. Tjek planen mod alle regler, før du viser den
+
+    ## Format
+
+    Overskrift: Dagsplan for [dato].
+
+    Øverst: elprisernes kilde (Energi Data Service, DayAheadPrices, DK1), dato for priserne, og hvilke dokumenter du har brugt.
+
+    En tabel med kolonnerne: Maskine | Start | Slut | Ordre | Kunde | Program | kg | kWh | Pris i kr.
+
+    En tabel pr. kunde: Tørring færdig | Levering senest | Når vi det?
+
+    Nederst: samlet strøm i kWh, samlet pris, og det, der skal tjekkes af vagthavende.
+
+    ## Regler
+
+    - Kundeaftalen går altid forud for prisen, fordi en for sen levering koster mere end strømmen
+    - Kan en levering ikke nås, så skriv det øverst med rødt flag, og foreslå en løsning. Gæt aldrig
+    - Skriv [mangler], hvis en oplysning mangler, fordi planen ellers ser rigtig ud uden at være det
+    - Brug kun priser, du har hentet. Find aldrig på priser
+    - Gem kun planen med fjordvask_gem_dagsplan, når jeg har skrevet, at den er godkendt
+    ```
+
 ## Trin 5: Kør det hele, og tjek planen
 
 **Ca. 25 minutter**
@@ -297,51 +345,7 @@ Tal om det i parret, og skriv et kort svar til hvert spørgsmål:
 
 ## Løsning
 
-??? success "Et bud på SKILL.md"
-    ```markdown
-    ---
-    name: dagsplan
-    description: Brug denne skill, når jeg beder om Fjordvasks dagsplan, vaskeplan eller plan for maskinerne i morgen. Lægger vask og tørring i de billigste timer uden at nogen levering kommer for sent.
-    ---
-
-    # Dagsplan for Fjordvask
-
-    Du lægger morgendagens plan for Fjordvasks maskiner. Planen skal først og fremmest sikre, at alle leveringer når frem til tiden. Derefter skal strømmen være så billig som muligt.
-
-    ## Arbejdsgang
-
-    Kopiér tjeklisten ind i dit svar, og sæt kryds undervejs:
-
-    - [ ] 1. Hent morgendagens ordrer med fjordvask_hent_ordrer og maskinerne med fjordvask_hent_maskiner
-    - [ ] 2. Læs dokumenter/kundeaftaler-2026.md, dokumenter/vaskeprogrammer.md og dokumenter/driftsregler.md. Brug aldrig kundeaftaler-2024.md, den er erstattet
-    - [ ] 3. Hent elpriserne for i morgen i DK1 fra https://api.energidataservice.dk/dataset/DayAheadPrices med start=StartOfDay%2BP1D, end=StartOfDay%2BP2D, filter={"PriceArea":["DK1"]}, sort=TimeDK asc og limit=100. Er der ingen poster, så hent i dag med start=StartOfDay og end=StartOfDay%2BP1D, og skriv øverst i planen, at den bygger på dagens priser
-    - [ ] 4. Del hver ordre i omgange på højst 60 kg, og find program, tid og kWh for hver omgang i vaskeprogrammer.md
-    - [ ] 5. Find for hver kunde, hvornår tørretumbleren senest skal være færdig: leveringstiden minus 1 time og 30 minutter
-    - [ ] 6. Læg tørringen først, fordi den bruger mest strøm. Brug de billigste kvarterer mellem kl. 06:00 og 22:00, som når fristen
-    - [ ] 7. Læg vasken, så den slutter højst 2 timer før tørringen starter. Brug ikke V3 kl. 08:00-12:00. Vask og tør Rideklubbens hestedækner alene
-    - [ ] 8. Beregn prisen for hver omgang: kWh gange gennemsnittet af spotprisen i de kvarterer, maskinen kører, delt med 1.000
-    - [ ] 9. Tjek planen mod alle regler, før du viser den
-
-    ## Format
-
-    Overskrift: Dagsplan for [dato].
-
-    Øverst: elprisernes kilde (Energi Data Service, DayAheadPrices, DK1), dato for priserne, og hvilke dokumenter du har brugt.
-
-    En tabel med kolonnerne: Maskine | Start | Slut | Ordre | Kunde | Program | kg | kWh | Pris i kr.
-
-    En tabel pr. kunde: Tørring færdig | Levering senest | Når vi det?
-
-    Nederst: samlet strøm i kWh, samlet pris, og det, der skal tjekkes af vagthavende.
-
-    ## Regler
-
-    - Kundeaftalen går altid forud for prisen, fordi en for sen levering koster mere end strømmen
-    - Kan en levering ikke nås, så skriv det øverst med rødt flag, og foreslå en løsning. Gæt aldrig
-    - Skriv [mangler], hvis en oplysning mangler, fordi planen ellers ser rigtig ud uden at være det
-    - Brug kun priser, du har hentet. Find aldrig på priser
-    - Gem kun planen med fjordvask_gem_dagsplan, når jeg har skrevet, at den er godkendt
-    ```
+Den færdige `SKILL.md` ligger i [trin 4](#trin-4-skriv-skillen-skill) under skabelonen.
 
 ??? success "Den færdige opencode.json"
     Det er filen fra trin 3. Den har både API'en og MCP-serveren. Skill'en er tilladt med reglen for `skill`. Vil du kun tillade netop denne skill, så skift `"*"` ud med `"dagsplan"` i den regel. Se [Samme skill i OpenCode](https://hellstern.github.io/laer-skills/byg/opencode/) i Lær skills.
