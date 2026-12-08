@@ -141,7 +141,7 @@ OpenCode læser kun `opencode.json`, når programmet starter. Retter du i filen,
             Get-Process *opencode* -ErrorAction SilentlyContinue
             ```
 
-            Kommer der ingenting frem, er OpenCode lukket. Står der noget, så stop det med `Stop-Process -Name opencode -Force`.
+            Kommer der ingenting frem, er OpenCode lukket. Står der noget, f.eks. `opencode-cli` og `opencode-pty`, så stop det hele med `Get-Process *opencode* | Stop-Process -Force`. Det virker også, hvis du bruger Windows-appen.
 
         3. Gå til projektmappen, og start igen:
 
