@@ -116,7 +116,7 @@ Lav nu det samme uden serveren. Åbn `opencode.json` i Notesblok eller TextEdit,
         "disabled": true
 ```
 
-Gem filen, luk OpenCode, og åbn det igen. Stil det samme spørgsmål om Outlook i en ny samtale.
+Gem filen, luk OpenCode helt, og åbn det igen. Stil det samme spørgsmål om Outlook i en ny samtale.
 
 Agenten `mslearn` vil nu sige, at den ikke kan finde svaret, fordi den ikke må svare uden serveren. Tryk derfor på **Tab**, til der står `build` nederst, og stil spørgsmålet igen. Den indbyggede agent `build` har ikke systemprompten, så den svarer ud fra det, modellen har lært.
 

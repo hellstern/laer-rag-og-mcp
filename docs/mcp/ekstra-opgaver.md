@@ -5,7 +5,7 @@ Fire opgaver til dig, der vil prøve mere. De tre første bruger Microsoft Learn
 **Tid:** ca. 20 minutter pr. opgave · **Du skal bruge:** OpenCode og mapperne `mcp-eksempel` og `lyngholt-personalehaandbog`
 
 !!! tip "Når du har rettet i opencode.json"
-    Gem filen, luk OpenCode, og åbn det igen. Ellers bruger OpenCode stadig den gamle opsætning. Virker filen ikke efter en rettelse, så se [Fejlfinding](../opslag/fejlfinding.md), eller pak zip-filen ud igen.
+    Gem filen, luk OpenCode helt, og åbn det igen. Ellers bruger OpenCode stadig den gamle opsætning. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode). Virker filen ikke efter en rettelse, så se [Fejlfinding](../opslag/fejlfinding.md), eller pak zip-filen ud igen.
 
 ## Opgave 1: Hvad kan serveren?
 
@@ -59,7 +59,7 @@ Værktøjet `microsoft_docs_fetch` henter hele sider. Det giver mere tekst til m
     { "action": "mslearn_microsoft_docs_fetch", "resource": "*", "effect": "deny" }
     ```
 
-4. Gem, genstart OpenCode, og stil det samme spørgsmål i en ny samtale.
+4. Gem, luk OpenCode helt, åbn det igen, og stil det samme spørgsmål i en ny samtale.
 
 | | Med fetch | Uden fetch |
 | --- | --- | --- |
@@ -96,15 +96,21 @@ På [Hvad er MCP?](index.md) stod der, at en løsning kan bruge begge: RAG til p
         }
       },
       "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" },
         { "action": "edit", "resource": "*", "effect": "ask" },
-        { "action": "shell", "resource": "*", "effect": "deny" },
-        { "action": "webfetch", "resource": "*", "effect": "deny" },
-        { "action": "websearch", "resource": "*", "effect": "deny" }
+        { "action": "question", "resource": "*", "effect": "allow" },
+        { "action": "skill", "resource": "*", "effect": "allow" },
+        { "action": "mslearn_*", "resource": "*", "effect": "allow" }
       ]
     }
     ```
 
-2. Gem, åbn mappen i OpenCode, og tjek med `/mcps`, at `mslearn` er forbundet.
+    Rettighederne er de samme som i mappen, plus den sidste regel, der giver lov til værktøjerne fra `mslearn`.
+
+2. Gem, luk OpenCode helt, åbn mappen igen, og tjek med `/mcps`, at `mslearn` er forbundet.
 3. Start en ny samtale, og skriv:
 
     ```text

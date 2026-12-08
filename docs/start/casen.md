@@ -18,7 +18,7 @@ Hent [lyngholt-personalehaandbog.zip](../filer/lyngholt-personalehaandbog.zip), 
 | `personalehaandbog-2024.md` | Den gamle håndbog. Den ligger stadig på intranettet |
 | `nyhedsbrev-2026-09.txt` | Et nyhedsbrev om et forsøg med mere hjemmearbejde i Kommunikation |
 | `it-regler.md` | IT-regler, bl.a. om brug af AI-værktøjer |
-| `opencode.json` | Får OpenCode til at spørge, før den skriver, og slår nettet fra |
+| `opencode.json` | Forbyder alt, undtagen at læse og søge i filerne. Får OpenCode til at spørge, før den skriver, og slår nettet fra |
 | `LAES-MIG.txt` | Kort beskrivelse af mappen |
 
 !!! warning "Dokumenterne er ikke perfekte, og det er med vilje"

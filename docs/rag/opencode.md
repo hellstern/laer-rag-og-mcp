@@ -10,7 +10,7 @@ I OpenCode er projektmappen agentens viden. Agenten kan læse filerne i mappen, 
 2. Vælg mappen `lyngholt-personalehaandbog`.
 3. Vælg en gratis model i modelvælgeren ved tekstfeltet.
 
-`opencode.json` i mappen slår nettet fra (`webfetch` og `websearch` er `deny`). Så kan agenten kun svare ud fra filerne, ikke ud fra noget, den finder på nettet. Se [Filen opencode.json](../start/opencode-json.md), hvis du vil vide, hvordan filen er bygget op.
+`opencode.json` i mappen forbyder alt og tillader kun, at agenten læser og søger i filerne. Den skal spørge, før den ændrer noget. Nettet og terminalen er spærret. Så kan agenten kun svare ud fra filerne, ikke ud fra noget, den finder på nettet. Se [Filen opencode.json](../start/opencode-json.md), hvis du vil vide, hvordan filen er bygget op.
 
 ## Trin 2: Giv agenten reglerne
 

@@ -209,15 +209,16 @@ Du prøver to måder: først et **udtræk**, hvor du henter data én gang og læ
 Et udtræk bliver forældet. Spørger nogen om 2028, er filen ikke nok. Her lader du agenten hente data selv, men kun fra dette ene API.
 
 1. Fjern `helligdage-2027.json` fra mappen.
-2. Åbn `opencode.json` i mappen, og tilføj denne regel sidst i listen under `permissions`. Husk kommaet efter reglen før:
+2. Åbn `opencode.json` i mappen, og tilføj disse to regler sidst i listen under `permissions`. Husk kommaet efter reglen før:
 
     ```json
+    { "action": "webfetch", "resource": "*", "effect": "ask" },
     { "action": "webfetch", "resource": "https://date.nager.at/*", "effect": "allow" }
     ```
 
-    Reglen før siger, at agenten ikke må hente noget på nettet. Den sidste regel, der passer, vinder. Derfor må agenten nu hente fra Nager.Date, men stadig ikke fra andre adresser.
+    Den første regel i filen forbyder alt, og den sidste regel, der passer, vinder. Den første af de nye regler giver agenten værktøjet `webfetch`, men den skal spørge dig, før den henter noget. Den anden tillader Nager.Date uden at spørge. Uden den første regel skjuler OpenCode værktøjet helt. Se [Én adresse på nettet kræver to regler](../start/opencode-json.md#sadan-lser-du-filen).
 
-3. Gem, luk OpenCode, og åbn det igen. Start en ny samtale, og skriv:
+3. Gem, luk OpenCode helt, og åbn det igen. Start en ny samtale, og skriv:
 
     ```text
     Du svarer medarbejdere hos Lyngholt Tæpper A/S.
@@ -229,10 +230,10 @@ Et udtræk bliver forældet. Spørger nogen om 2028, er filen ikke nok. Her lade
 4. Stil spørgsmål 1 fra del A igen. Spørg derefter: `Hvor mange arbejdsdage er der i maj 2028?`
 5. Fold værktøjskaldene ud. Hentede agenten fra den rigtige adresse?
 6. Bed agenten: `Find nyheder om nye danske helligdage på dr.dk.` Hvad sker der?
-7. Fjern reglen igen bagefter, og gem.
+7. Fjern de to regler igen bagefter, og gem.
 
 ??? tip "Det skal du se efter"
-    Du skal kunne se et `webfetch`-kald til `date.nager.at` i sporet. Forsøget på at hente fra dr.dk skal blive afvist, fordi kun Nager.Date er tilladt. Spørg også dig selv: Hvad sendte agenten til API'et? Her kun et årstal. Hos en kunde kunne det være kundenumre eller navne.
+    Du skal kunne se et `webfetch`-kald til `date.nager.at` i sporet. Når agenten vil hente fra dr.dk, skal OpenCode spørge dig først, fordi kun Nager.Date er tilladt uden at spørge. Vælg **Deny**. Hentede den fra dr.dk uden at spørge, er reglerne i forkert rækkefølge. Spørg også dig selv: Hvad sendte agenten til API'et? Her kun et årstal. Hos en kunde kunne det være kundenumre eller navne.
 
 | | Udtræk (del A) | Live-opslag (del B) |
 | --- | --- | --- |

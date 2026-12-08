@@ -27,7 +27,7 @@ Reglerne læses oppefra og ned, og den sidste regel, der passer, vinder. Se ogs�
 !!! example "Øvelse: Spørg først"
     1. Åbn `opencode.json` i mappen `mcp-eksempel`.
     2. Tilføj reglen `{ "action": "mslearn_*", "resource": "*", "effect": "ask" }` sidst i listen under `permissions`. Husk kommaet efter reglen før.
-    3. Gem, luk OpenCode, og åbn det igen.
+    3. Gem, luk OpenCode helt, og åbn det igen. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode).
     4. Stil et spørgsmål om Excel. Spørger agenten nu, før den bruger serveren?
     5. Vælg **Deny** én gang. Hvad gør agenten så?
 
@@ -54,6 +54,11 @@ En server kan også selv stoppe midt i et værktøjskald og bede dig om noget, f
 ## En regel er et ønske, en rettighed er en lås
 
 Du kan skrive i instruktionerne: "Brug aldrig værktøjet til at slette ordrer." Modellen følger det som regel, men ikke altid. Er værktøjet slået fra med `deny`, kan agenten ikke bruge det, uanset hvad den finder på. Det, agenten aldrig må, skal den ikke have rettigheden til.
+
+Det sikreste er at forbyde alt først og derefter tillade det, agenten skal bruge. Så er et nyt værktøj, som ingen har tænkt på, også forbudt. Det er sådan, alle kursets `opencode.json`-filer er bygget.
+
+!!! warning "En lås virker kun på de døre, den sidder i"
+    En rettighed er kun en lås, hvis programmet faktisk tjekker den. I OpenCodes app går den indbyggede browser i øjeblikket uden om rettighederne på grund af en fejl. Derfor slår kursets filer browseren fra med `"plugin": ["-opencode.browser"]`. Se [Filen opencode.json](../start/opencode-json.md#sadan-lser-du-filen). Tjek altid låsen ved at bede agenten gøre det, den ikke må, og se efter, hvad der faktisk sker, ikke kun hvad den skriver.
 
 ## Tekst fra et system er ikke en ordre
 

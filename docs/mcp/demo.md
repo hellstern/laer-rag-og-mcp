@@ -158,10 +158,15 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
     }
   },
   "permissions": [
+    { "action": "*", "resource": "*", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "*", "effect": "deny" },
-    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
+    { "action": "havegrej_*", "resource": "*", "effect": "allow" },
+    { "action": "browser_*", "resource": "*", "effect": "allow" },
     { "action": "havegrej_send_kundemail", "resource": "*", "effect": "ask" }
   ]
 }
@@ -175,6 +180,9 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
 | `"--isolated"` | Browseren bruger en tom profil. Den ser ikke dine logins, cookies eller din historik |
 | `"--allowed-origins"` | Browseren må kun hente fra FynFragts side. Prøver den en anden side, bliver den blokeret |
 | `"timeout"` | Giver Playwright to minutter til at blive hentet og starte første gang |
+| `"*"` med `deny` | Først forbydes alt. Så kan hverken nettet, terminalen eller dine egne MCP-servere dukke op midt i demoen. Se [Filen opencode.json](../start/opencode-json.md#sadan-lser-du-filen) |
+| `read`, `glob`, `grep`, `edit`, `question`, `skill` | Det samme som i RAG-mappen: læse og søge i filer, rette efter at have spurgt, stille spørgsmål og bruge skills |
+| `havegrej_*` og `browser_*` med `allow` | Agenten må bruge ordresystemet og Playwright-browseren |
 | `havegrej_send_kundemail` med `ask` | Agenten skal spørge, før den sender en mail |
 
 !!! warning "En browser med dine logins er noget andet"
@@ -184,8 +192,8 @@ Mails, som agenten "sender", lander som tekstfiler i mappen `udbakke`. Intet bli
 
 | Problem | Prøv |
 | --- | --- |
-| `havegrej` står ikke som forbundet | Tjek, at Node.js er installeret. Åbn en terminal, og skriv `node --version`. Luk OpenCode, og åbn det igen |
-| `browser` står ikke som forbundet | Første gang skal Playwright hentes. Vent et minut, og luk og åbn OpenCode igen. Et firmanetværk kan blokere hentningen |
+| `havegrej` står ikke som forbundet | Tjek, at Node.js er installeret. Åbn en terminal, og skriv `node --version`. Luk OpenCode helt, og åbn det igen. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode) |
+| `browser` står ikke som forbundet | Første gang skal Playwright hentes. Vent et minut, og luk OpenCode helt, og åbn det igen. Et firmanetværk kan blokere hentningen |
 | Browseren åbner ikke, eller der står, at Chrome mangler | Installér Google Chrome. Eller tilføj `"--browser", "msedge"` i `command`, så Microsoft Edge bruges |
 | FynFragt svarer ikke på localhost:8765 | Et andet program bruger porten. Luk andre OpenCode-vinduer med demoen |
 | Agenten bruger ikke browseren | Skriv i opgaven: "Brug browseren til at slå op hos FynFragt." |

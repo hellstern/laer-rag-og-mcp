@@ -104,7 +104,7 @@ Den første af de to regler er nødvendig. Er `webfetch` kun forbudt via reglen 
 
 Rækkefølgen betyder noget. Flytter du reglerne op over reglen med `"*"` og `deny`, er alt forbudt igen. Browseren i appen og dine egne MCP-servere er stadig spærret.
 
-Luk OpenCode, og åbn det igen, så filen bliver læst. Start en ny samtale, og skriv:
+Luk OpenCode helt, og åbn det igen, så filen bliver læst. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode). Start en ny samtale, og skriv:
 
 ```text
 Hent elpriserne for i morgen i DK1 fra Energi Data Service, datasættet DayAheadPrices.
@@ -160,7 +160,7 @@ Fjordvasks ordrer og maskiner står i produktionssystemet. Det har en MCP-server
 }
 ```
 
-3. Luk OpenCode, og åbn det igen. Skriv `/mcps`, og tjek, at `fjordvask` står som forbundet.
+3. Luk OpenCode helt, og åbn det igen. Skriv `/mcps`, og tjek, at `fjordvask` står som forbundet.
 4. Start en ny samtale, og skriv:
 
 ```text
@@ -358,7 +358,7 @@ Den færdige `SKILL.md` ligger i [trin 4](#trin-4-skriv-skillen-skill) under ska
 | Agenten siger, at den ikke har et værktøj til at hente fra nettet | Reglen `{ "action": "webfetch", "resource": "*", "effect": "ask" }` mangler. Den skal stå lige før reglen for Energi Data Service. Se trin 2 |
 | Agenten må ikke hente elpriserne | Tjek, at linjen med `https://api.energidataservice.dk/*` står efter linjen med `"*"` og `deny`. Luk OpenCode helt, og åbn det igen. Se [Sådan genstarter du OpenCode](../start/opencode-json.md#sadan-genstarter-du-opencode) |
 | Agenten går på nettet, selv om det er slået fra | Tjek, at `"plugin": ["-opencode.browser"]` står i filen. Ellers er det en MCP-server fra din egen opsætning. Se [Filen opencode.json](../start/opencode-json.md#filen-for-hele-computeren) |
-| `fjordvask` står ikke som forbundet | Tjek `node --version` i en terminal. Tjek, at du har åbnet mappen `fjordvask` og ikke en mappe over den. Luk og åbn OpenCode |
+| `fjordvask` står ikke som forbundet | Tjek `node --version` i en terminal. Tjek, at du har åbnet mappen `fjordvask` og ikke en mappe over den. Luk OpenCode helt, og åbn det igen |
 | OpenCode starter ikke efter ændringen | Der er en fejl i `opencode.json`, typisk et komma for meget eller for lidt. Kopiér hele filen fra trinnet igen |
 | Agenten finder ikke skill'en | Filen skal ligge i `.opencode/skills/dagsplan/SKILL.md`, og description skal være udfyldt. Start en ny samtale |
 | Agenten bruger aftalen fra 2024 | Skriv det som en regel i skill'en, og kør igen |

@@ -10,8 +10,9 @@ Bruger du OpenCode på kurset, møder du filen `opencode.json` i begge mapper. D
 
 | Uden filen | Med filen fra kurset |
 | --- | --- |
-| Agenten bruger OpenCodes standardindstillinger | Agenten skal spørge, før den ændrer filer |
-| Agenten kan gå på nettet | Agenten kan ikke gå på nettet |
+| Agenten må alt: læse, rette, køre kommandoer og gå på nettet | Alt er forbudt, undtagen det agenten skal bruge |
+| Agenten retter filer uden at spørge | Agenten skal spørge, før den ændrer filer |
+| Agenten kan gå på nettet | Agenten kan ikke gå på nettet, heller ikke via appens browser eller dine egne MCP-servere |
 | Ingen MCP-servere | MCP-serveren `mslearn` er koblet på (kun i `mcp-eksempel`) |
 
 Filen er ikke en instruktion til modellen, som modellen kan vælge at følge. Det er programmet, der læser den og sørger for, at reglerne holdes. Det er derfor, kurset siger, at en regel er et ønske, men en rettighed er en lås.
@@ -37,10 +38,13 @@ Her er filen fra mappen `lyngholt-personalehaandbog`:
   "$schema": "https://opencode.ai/config.json",
   "plugin": ["-opencode.browser"],
   "permissions": [
+    { "action": "*", "resource": "*", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "*", "effect": "deny" },
-    { "action": "websearch", "resource": "*", "effect": "deny" }
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" }
   ]
 }
 ```
@@ -50,11 +54,23 @@ Her er filen fra mappen `lyngholt-personalehaandbog`:
 | `"$schema"` | Fortæller, hvilket format filen følger. Gør, at nogle editorer kan finde fejl i filen. Lad den stå |
 | `"plugin": ["-opencode.browser"]` | Slår browseren i OpenCodes app fra. Se boksen nedenfor |
 | `"permissions"` | Listen over rettigheder. Hver linje er én regel |
-| `"action"` | Hvad reglen handler om: `edit` er at ændre filer, `shell` er at køre kommandoer, `webfetch` er at hente en side på nettet, `websearch` er at søge på nettet |
+| `"action"` | Hvad reglen handler om: `*` er alt, `read` er at læse filer, `glob` og `grep` er at finde filer og søge i dem, `edit` er at ændre filer, `question` er at stille dig et spørgsmål, og `skill` er at bruge en skill. Andre, du møder på kurset: `shell` er at køre kommandoer, `webfetch` er at hente en side på nettet, `websearch` er at søge på nettet, og `mslearn_*` er alle værktøjer fra MCP-serveren `mslearn` |
 | `"resource"` | Hvad reglen gælder for. `*` betyder alt |
 | `"effect"` | `allow` betyder, at agenten må. `ask` betyder, at den skal spørge dig. `deny` betyder, at den ikke må |
 
-Reglerne læses oppefra og ned, og **den sidste regel, der passer, vinder**. Det bruger du, når du vil slå noget fra generelt og kun åbne for én ting. Se f.eks. opgave 5 i [Ekstra opgaver til RAG](../rag/ekstra-opgaver.md).
+Reglerne læses oppefra og ned, og **den sidste regel, der passer, vinder**. Den første regel forbyder alt. Reglerne under den åbner for præcis det, agenten skal bruge til RAG: læse og søge i filerne, spørge dig, bruge skills og rette, når du har sagt ja. Alt andet er forbudt: nettet, terminalen, underagenter og alle MCP-servere, også dem, du ikke kender navnet på.
+
+Det er den sikre måde at skrive filen på. Forbyder du i stedet enkelte ting, f.eks. `webfetch`, er alt det, du ikke har tænkt på, tilladt. Skal agenten bruge mere, tilføjer du en `allow`- eller `ask`-regel for netop det sidst i listen. Se f.eks. trin 2 og 3 i [samleopgaven](../samleopgave/index.md).
+
+!!! info "Fakta: Én adresse på nettet kræver to regler"
+    Er alt forbudt, skjuler OpenCode værktøjet `webfetch` helt for agenten. Så hjælper det ikke at tillade én adresse. Agenten svarer bare, at den ikke har et værktøj til at hente fra nettet. Brug derfor to regler sidst i listen:
+
+    ```json
+    { "action": "webfetch", "resource": "*", "effect": "ask" },
+    { "action": "webfetch", "resource": "https://api.energidataservice.dk/*", "effect": "allow" }
+    ```
+
+    Den første giver agenten værktøjet, men den skal spørge dig, før den henter fra andre adresser. Den anden tillader netop den ene adresse uden at spørge.
 
 !!! warning "Fakta: Appens browser går uden om rettighederne"
     OpenCodes app til Windows og Mac har en indbygget browser i panelet til højre. Agenten kan styre den med værktøjer, der hedder `browser_...`, f.eks. `browser_tabs_open`. På grund af en fejl i OpenCode bliver browseren ikke stoppet af rettighederne i `opencode.json`, heller ikke af en regel, der forbyder alt. Appen giver selv browseren lov, og den regel kommer efter dine.
@@ -106,21 +122,24 @@ Kurset beder dig flere gange tilføje en regel. Gør det sådan:
 
 ### Kommaet er den typiske fejl
 
-Sådan ser listen ud, når du har tilføjet en regel sidst. Læg mærke til kommaet efter `websearch`-reglen, der før var den sidste:
+Sådan ser listen ud, når du har tilføjet en regel sidst. Læg mærke til kommaet efter `skill`-reglen, der før var den sidste:
 
 ```json
   "permissions": [
+    { "action": "*", "resource": "*", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
     { "action": "edit", "resource": "*", "effect": "ask" },
-    { "action": "shell", "resource": "*", "effect": "deny" },
-    { "action": "webfetch", "resource": "*", "effect": "deny" },
-    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "question", "resource": "*", "effect": "allow" },
+    { "action": "skill", "resource": "*", "effect": "allow" },
     { "action": "mslearn_*", "resource": "*", "effect": "ask" }
   ]
 ```
 
 | Fejl | Sådan ser det ud |
 | --- | --- |
-| Komma mangler | `"deny" }` og så en ny linje med `{` uden komma imellem |
+| Komma mangler | `"allow" }` og så en ny linje med `{` uden komma imellem |
 | Komma for meget | `"ask" },` på den sidste linje lige før `]` |
 | Forkerte anførselstegn | `“deny”` i stedet for `"deny"`. Sker tit i TextEdit og Word |
 | Forkert stavet | `"permission"` i stedet for `"permissions"`, eller `"Deny"` med stort |
@@ -182,38 +201,19 @@ Den fil, du lægger i en mappe, gælder kun for den mappe. OpenCode kan også ha
 
 Har du begge filer, slår OpenCode dem sammen. Står den samme indstilling i begge, vinder filen i projektmappen. Det er derfor, kurset lægger reglerne i mappen: Så ved du præcis, hvad der gælder, når du åbner den.
 
-!!! warning "Fakta: Dine egne MCP-servere er ikke omfattet af `webfetch`"
-    Har du selv koblet MCP-servere på i filen for hele computeren, f.eks. OpenCode Browse, er de også med i kursets mapper. Reglerne for `webfetch` og `websearch` gælder kun OpenCodes egne værktøjer til nettet. Et MCP-værktøj har sit eget navn, `<server>_<værktøj>`, så det bliver ikke stoppet.
+!!! warning "Fakta: Dine egne MCP-servere er med i kursets mapper"
+    Har du selv koblet MCP-servere på i filen for hele computeren, f.eks. OpenCode Browse, er de også med i kursets mapper. Kursets filer forbyder alt først, så de er spærret. Men skriver du selv en fil, der kun forbyder `webfetch` og `websearch`, slipper de igennem. Reglerne for `webfetch` og `websearch` gælder kun OpenCodes egne værktøjer til nettet. Et MCP-værktøj har sit eget navn, `<server>_<værktøj>`.
 
-    Som standard kalder agenten dine MCP-servere gennem værktøjet **Execute** (Code Mode). Den skriver et lille stykke kode, der kalder serverens værktøjer. Så står der kun `Execute` under **Used**, og en regel for `<server>_*` bliver ikke ramt. Kursets egne servere har `"codemode": false`, så de vises hver for sig.
+    Som standard kalder agenten dine MCP-servere gennem værktøjet **Execute** (Code Mode). Den skriver et lille stykke kode, der kalder serverens værktøjer. Så står der kun `Execute` under **Used**, og en regel for `<server>_*` bliver ikke ramt. Kursets egne servere har `"codemode": false`, så de vises hver for sig. Reglen med `"*"` og `deny` spærrer også Execute.
 
     **Find dine servere.** Skriv `opencode debug config` i en terminal i projektmappen. Se efter `"mcp"` under filen i `.config\opencode`. Navnene under `"servers"` er dine MCP-servere.
 
-    **Den sikre løsning: forbyd alt, og tillad det, agenten skal bruge.** Så er du dækket, også mod værktøjer, du ikke kender navnet på. Til RAG-opgaverne ser filen sådan ud:
-
-    ```json
-    {
-      "$schema": "https://opencode.ai/config.json",
-      "plugin": ["-opencode.browser"],
-      "permissions": [
-        { "action": "*", "resource": "*", "effect": "deny" },
-        { "action": "read", "resource": "*", "effect": "allow" },
-        { "action": "glob", "resource": "*", "effect": "allow" },
-        { "action": "grep", "resource": "*", "effect": "allow" },
-        { "action": "edit", "resource": "*", "effect": "ask" },
-        { "action": "question", "resource": "*", "effect": "allow" },
-        { "action": "skill", "resource": "*", "effect": "allow" }
-      ]
-    }
-    ```
-
-    Den første regel spærrer alt: nettet, terminalen, Execute, underagenter og alle MCP-servere. Reglerne under den åbner for at læse og søge i filer, rette efter at have spurgt, stille dig spørgsmål og bruge skills. Skal agenten bruge mere, f.eks. en MCP-server i samleopgaven, tilføjer du en `allow`-regel for netop det sidst i listen. Til en enkelt adresse på nettet skal du bruge to regler: `webfetch` med `"*"` og `ask`, og derefter `webfetch` med adressen og `allow`. Uden den første skjuler OpenCode værktøjet helt. Se trin 2 i [samleopgaven](../samleopgave/index.md#trin-2-hent-elpriserne-api).
-
-    Genstart OpenCode, og test med pizzaopskriften igen. Bed den også om at køre kommandoen `dir`. Begge dele skal blive afvist.
+    **Test spærringen.** Skriv "Gå på nettet og find en pizzaopskrift" og "Kør kommandoen dir" i en ny samtale. Begge dele skal blive afvist, og der må ikke åbne sig en fane i panelet til højre.
 
 !!! abstract "Det vigtigste"
     - `opencode.json` ligger i projektmappen og bestemmer, hvad agenten må, og hvilke MCP-servere den er koblet på
     - Programmet håndhæver reglerne. Det er ikke noget, modellen kan vælge at se bort fra
-    - Tag en kopi, ret, gem, og åbn OpenCode igen. Tjek kommaerne
+    - Forbyd alt først, og tillad derefter kun det, agenten skal bruge
+    - Tag en kopi, ret, gem, og luk OpenCode helt, før du åbner det igen. Tjek kommaerne
 
 Næste side: [Hvad er RAG?](../rag/index.md).
