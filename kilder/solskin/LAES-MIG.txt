@@ -8,7 +8,8 @@ server/                  Solskins bookingsystem som MCP-server. Kræver Node.js 
 opencode.json            Rettigheder. Her tilføjer du selv API'en og MCP-serveren undervejs
 udkast/                  Her lander svarudkastene, når de gemmes. Mappen oprettes første gang
 
-Du skriver selv skill'en i .opencode/skills/indbakke/SKILL.md.
+Du skriver selv skill'en i .opencode/skills/indbakke/SKILL.md
+og de to subagenter i .opencode/agents/postlaeser.md og .opencode/agents/kontrollant.md.
 Alle firmaer, personer, bookinger og mails er opdigtede. Nedbøren er rigtig og hentes fra DMI.
 
 Vejledning: https://hellstern.github.io/laer-rag-og-mcp/samleopgave/solskin/
