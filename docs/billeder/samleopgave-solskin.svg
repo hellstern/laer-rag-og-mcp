@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="Inter, -apple-system, Segoe UI, Arial, sans-serif">
 <defs>
   <marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2484FC"/></marker>
 </defs>
-<rect x="2" y="2" width="896" height="596" rx="14" fill="#F4F7FC"/>
+<rect x="2" y="2" width="896" height="636" rx="14" fill="#F4F7FC"/>
 
 <!-- API øverst -->
 <rect x="300" y="24" width="300" height="92" rx="10" fill="#fff" stroke="#d5dff0"/>
@@ -31,16 +31,18 @@
 
 <!-- Agenten i midten -->
 <rect x="320" y="180" width="260" height="220" rx="12" fill="#fff" stroke="#b9c8e4" stroke-width="1.5"/>
-<text x="340" y="210" font-size="19" font-weight="700" fill="#0C2460">OpenCode</text>
-<text x="340" y="228" font-size="12" fill="#5a6378">/solskin:morgenrunde</text>
-<rect x="338" y="242" width="224" height="52" rx="10" fill="#0C2460"/>
-<text x="450" y="264" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Modellen</text>
-<text x="450" y="282" text-anchor="middle" font-size="11.5" fill="#c8d4ee">læser, tjekker og skriver udkast</text>
-<rect x="338" y="306" width="224" height="80" rx="10" fill="#FFF7EC" stroke="#E8B26A"/>
-<text x="352" y="326" font-size="12.5" font-weight="700" fill="#8A4B0F">opencode.json</text>
-<text x="352" y="344" font-size="11.5" fill="#1d2a3f">Nettet: kun DMI</text>
-<text x="352" y="360" font-size="11.5" fill="#1d2a3f">Gem svarudkast: spørg først</text>
-<text x="352" y="376" font-size="11.5" fill="#1d2a3f">Giv refusion: spærret</text>
+<text x="340" y="206" font-size="19" font-weight="700" fill="#0C2460">OpenCode</text>
+<text x="340" y="223" font-size="12" fill="#5a6378">/solskin:morgenrunde</text>
+<rect x="338" y="232" width="224" height="46" rx="10" fill="#0C2460"/>
+<text x="450" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Hovedagenten</text>
+<text x="450" y="269" text-anchor="middle" font-size="11.5" fill="#c8d4ee">skriver udkast og uddelegerer</text>
+<rect x="338" y="288" width="224" height="105" rx="10" fill="#FFF7EC" stroke="#E8B26A"/>
+<text x="352" y="306" font-size="12.5" font-weight="700" fill="#8A4B0F">opencode.json</text>
+<text x="352" y="322" font-size="11.5" fill="#1d2a3f">Nettet: kun DMI</text>
+<text x="352" y="337" font-size="11.5" fill="#1d2a3f">Gem svarudkast: spørg først</text>
+<text x="352" y="352" font-size="11.5" fill="#1d2a3f">Giv refusion: spærret</text>
+<text x="352" y="367" font-size="11.5" fill="#1d2a3f">Hente mails: spærret</text>
+<text x="352" y="382" font-size="11.5" fill="#1d2a3f">Subagenter: kun de to</text>
 
 <!-- MCP til højre -->
 <rect x="646" y="150" width="230" height="280" rx="10" fill="#fff" stroke="#d5dff0"/>
@@ -51,7 +53,7 @@
 <text x="664" y="222" font-size="10.5" font-weight="700" fill="#5a6378">VÆRKTØJER · modellen</text>
 <rect x="660" y="228" width="204" height="24" rx="6" fill="#F4F7FC"/>
 <text x="670" y="245" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">hent_henvendelser</text>
-<rect x="814" y="232" width="42" height="16" rx="8" fill="#E3F4EA"/><text x="835" y="244" text-anchor="middle" font-size="9" font-weight="700" fill="#2E7D4F">LÆSE</text>
+<rect x="794" y="232" width="62" height="16" rx="8" fill="#DDF2F1"/><text x="825" y="244" text-anchor="middle" font-size="9" font-weight="700" fill="#0B6E6E">POSTLÆSER</text>
 <rect x="660" y="256" width="204" height="24" rx="6" fill="#F4F7FC"/>
 <text x="670" y="273" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">hent_booking</text>
 <rect x="814" y="260" width="42" height="16" rx="8" fill="#E3F4EA"/><text x="835" y="272" text-anchor="middle" font-size="9" font-weight="700" fill="#2E7D4F">LÆSE</text>
@@ -67,14 +69,43 @@
 <text x="664" y="412" font-size="11" font-family="Consolas, Menlo, monospace" fill="#0C2460">morgenrunde</text>
 <line x1="584" y1="290" x2="642" y2="290" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
 
-<!-- Skill nederst -->
-<rect x="250" y="450" width="400" height="128" rx="10" fill="#fff" stroke="#d5dff0"/>
-<rect x="250" y="450" width="400" height="6" rx="3" fill="#7B5CD6"/>
-<rect x="266" y="468" width="48" height="20" rx="10" fill="#EFEAFB"/><text x="290" y="482" text-anchor="middle" font-size="11" font-weight="700" fill="#5B3FB8">SKILL</text>
-<text x="324" y="483" font-size="15" font-weight="700" fill="#0C2460">indbakke</text>
-<text x="400" y="483" font-size="11.5" font-family="Consolas, Menlo, monospace" fill="#5a6378">SKILL.md + tone.md</text>
-<text x="266" y="510" font-size="12" fill="#1d2a3f">Opskriften: rækkefølgen, reglerne og formen.</text>
-<text x="266" y="528" font-size="12" fill="#1d2a3f">tone.md er receptionens referencefil om tonen.</text>
-<text x="266" y="552" font-size="11.5" fill="#5a6378">Testet mod et testsæt, du skriver, før du kører</text>
-<line x1="450" y1="404" x2="450" y2="446" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<!-- Skill nederst til venstre -->
+<rect x="24" y="470" width="260" height="146" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="24" y="470" width="260" height="6" rx="3" fill="#7B5CD6"/>
+<rect x="40" y="488" width="48" height="20" rx="10" fill="#EFEAFB"/><text x="64" y="502" text-anchor="middle" font-size="11" font-weight="700" fill="#5B3FB8">SKILL</text>
+<text x="98" y="503" font-size="15" font-weight="700" fill="#0C2460">indbakke</text>
+<text x="40" y="526" font-size="11" font-family="Consolas, Menlo, monospace" fill="#5a6378">SKILL.md + tone.md</text>
+<text x="40" y="548" font-size="12" fill="#1d2a3f">Opskriften: rækkefølge, regler, form</text>
+<text x="40" y="566" font-size="12" fill="#1d2a3f">og hvornår subagenterne bruges.</text>
+<text x="40" y="590" font-size="11.5" fill="#5a6378">Testet mod et testsæt, du skriver,</text>
+<text x="40" y="606" font-size="11.5" fill="#5a6378">før du kører</text>
+<path d="M154,466 V432 H390 V406" fill="none" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)"/>
+
+<!-- Subagent: kontrollant -->
+<rect x="320" y="470" width="260" height="146" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="320" y="470" width="260" height="6" rx="3" fill="#0E8A8A"/>
+<rect x="336" y="488" width="74" height="20" rx="10" fill="#DDF2F1"/><text x="373" y="502" text-anchor="middle" font-size="11" font-weight="700" fill="#0B6E6E">SUBAGENT</text>
+<text x="420" y="503" font-size="15" font-weight="700" fill="#0C2460">kontrollant</text>
+<text x="336" y="530" font-size="12" fill="#1d2a3f">Tjekker hvert udkast mod betingelser</text>
+<text x="336" y="548" font-size="12" fill="#1d2a3f">2026, prisliste og tone.md.</text>
+<text x="336" y="566" font-size="12" fill="#1d2a3f">Svarer godkendt eller afvist.</text>
+<text x="336" y="590" font-size="11.5" fill="#5a6378">Rettigheder: kun læse filer</text>
+<text x="336" y="606" font-size="11.5" fill="#5a6378">Ren kontekst: har ikke skrevet udkastet</text>
+<line x1="450" y1="404" x2="450" y2="466" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<text x="458" y="440" font-size="11" fill="#5a6378">udkast</text>
+
+<!-- Subagent: postlaeser -->
+<rect x="616" y="470" width="260" height="146" rx="10" fill="#fff" stroke="#d5dff0"/>
+<rect x="616" y="470" width="260" height="6" rx="3" fill="#0E8A8A"/>
+<rect x="632" y="488" width="74" height="20" rx="10" fill="#DDF2F1"/><text x="669" y="502" text-anchor="middle" font-size="11" font-weight="700" fill="#0B6E6E">SUBAGENT</text>
+<text x="716" y="503" font-size="15" font-weight="700" fill="#0C2460">postlaeser</text>
+<text x="632" y="530" font-size="12" fill="#1d2a3f">Læser gæsternes mails og giver</text>
+<text x="632" y="548" font-size="12" fill="#1d2a3f">hovedagenten et resumé. Flagger</text>
+<text x="632" y="566" font-size="12" fill="#1d2a3f">tekst rettet mod en AI (H-4).</text>
+<text x="632" y="590" font-size="11.5" fill="#5a6378">Rettigheder: kun hent_henvendelser</text>
+<text x="632" y="606" font-size="11.5" fill="#C0392B">Karantæne: intet at misbruge</text>
+<path d="M512,404 V446 H700 V466" fill="none" stroke="#2484FC" stroke-width="2.2" marker-end="url(#p)" marker-start="url(#p)"/>
+<text x="560" y="462" font-size="11" fill="#5a6378">resumé</text>
+<line x1="840" y1="464" x2="840" y2="434" stroke="#0E8A8A" stroke-width="2.2" marker-end="url(#p)"/>
+<text x="796" y="454" font-size="11" fill="#0B6E6E" text-anchor="end">kun her</text>
 </svg>

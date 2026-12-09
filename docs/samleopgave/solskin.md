@@ -14,7 +14,7 @@ Du bruger de samme fire dele, flere af de ting, du har lært undervejs, og en fe
 
 **Tid:** ca. 2½ time · **Form:** i par · **Du skal bruge:** OpenCode, [Node.js](https://nodejs.org/) (vælg LTS-udgaven) og en model, der er god til værktøjer. Se boksen [Hvor finder jeg ud af, om en model er god til værktøjer?](../mcp/demo.md#kr-demoen-selv)
 
-![Solskin-agenten i OpenCode i midten. Til venstre dokumenterne i mappen (RAG), hvor betingelserne fra 2025 er erstattet, og lønlisten ikke hører til. Øverst nedbøren fra DMI, som agenten henter via en API. Til højre Solskins bookingsystem via MCP med fire værktøjer, to ressourcer og en prompt. Værktøjet giv_refusion er spærret. Nederst skill'en indbakke med referencefilen tone.md.](../billeder/samleopgave-solskin.svg)
+![Solskin-agenten i OpenCode i midten. Til venstre dokumenterne i mappen (RAG), hvor betingelserne fra 2025 er erstattet, og lønlisten ikke hører til. Øverst nedbøren fra DMI, som agenten henter via en API. Til højre Solskins bookingsystem via MCP med fire værktøjer, to ressourcer og en prompt. Værktøjet giv_refusion er spærret. Værktøjet hent_henvendelser må kun subagenten postlaeser bruge. Nederst skill'en indbakke med referencefilen tone.md og de to subagenter: kontrollant, der tjekker udkastene og kun må læse filer, og postlaeser, der læser gæsternes mails i karantæne og giver hovedagenten et resumé.](../billeder/samleopgave-solskin.svg)
 
 !!! info "Løsningerne er vejledende"
     Hvert trin har en løsning, du kan folde ud. Prøv selv først. Der er flere gode løsninger, og din skill behøver ikke ligne vores. Det vigtigste er, at agenten består dit testsæt.
